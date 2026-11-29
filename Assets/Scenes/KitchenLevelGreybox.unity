@@ -16371,7 +16371,7 @@ Transform:
   - {fileID: 4014928386480801738}
   - {fileID: 1834912678}
   - {fileID: 4268040563103941392}
-  - {fileID: 4959219511758768389}
+  - {fileID: 821798822392283885}
   - {fileID: 364758557}
   - {fileID: 6640521309889043915}
   - {fileID: 8495066410552461209}
@@ -27938,6 +27938,11 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!4 &821798822392283885 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 5743552365862554601, guid: 82619754dc916a4479014483566e0065, type: 3}
+  m_PrefabInstance: {fileID: 4959219511758768388}
+  m_PrefabAsset: {fileID: 0}
 --- !u!33 &839735391576365459
 MeshFilter:
   m_ObjectHideFlags: 0
@@ -33537,65 +33542,9 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1002975788}
     m_Modifications:
-    - target: {fileID: 511048655383746497, guid: 82619754dc916a4479014483566e0065, type: 3}
-      propertyPath: m_Layer
-      value: 3
-      objectReference: {fileID: 0}
-    - target: {fileID: 511048655383746497, guid: 82619754dc916a4479014483566e0065, type: 3}
-      propertyPath: m_StaticEditorFlags
-      value: 2147483647
-      objectReference: {fileID: 0}
-    - target: {fileID: 982747191497869842, guid: 82619754dc916a4479014483566e0065, type: 3}
-      propertyPath: m_Convex
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1337735758416397153, guid: 82619754dc916a4479014483566e0065, type: 3}
-      propertyPath: m_Layer
-      value: 3
-      objectReference: {fileID: 0}
-    - target: {fileID: 1337735758416397153, guid: 82619754dc916a4479014483566e0065, type: 3}
-      propertyPath: m_StaticEditorFlags
-      value: 2147483647
-      objectReference: {fileID: 0}
-    - target: {fileID: 1600701927700645393, guid: 82619754dc916a4479014483566e0065, type: 3}
-      propertyPath: m_Convex
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1644562678110152046, guid: 82619754dc916a4479014483566e0065, type: 3}
-      propertyPath: m_Convex
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3618893320176409630, guid: 82619754dc916a4479014483566e0065, type: 3}
-      propertyPath: m_StaticEditorFlags
-      value: 2147483647
-      objectReference: {fileID: 0}
-    - target: {fileID: 3928712495938590424, guid: 82619754dc916a4479014483566e0065, type: 3}
-      propertyPath: m_Layer
-      value: 3
-      objectReference: {fileID: 0}
-    - target: {fileID: 3928712495938590424, guid: 82619754dc916a4479014483566e0065, type: 3}
-      propertyPath: m_StaticEditorFlags
-      value: 2147483647
-      objectReference: {fileID: 0}
-    - target: {fileID: 4169370275629179839, guid: 82619754dc916a4479014483566e0065, type: 3}
-      propertyPath: m_Convex
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4178635544378095160, guid: 82619754dc916a4479014483566e0065, type: 3}
-      propertyPath: m_Layer
-      value: 3
-      objectReference: {fileID: 0}
-    - target: {fileID: 4178635544378095160, guid: 82619754dc916a4479014483566e0065, type: 3}
-      propertyPath: m_StaticEditorFlags
-      value: 2147483647
-      objectReference: {fileID: 0}
     - target: {fileID: 4224713185007551034, guid: 82619754dc916a4479014483566e0065, type: 3}
       propertyPath: m_Name
       value: Flower
-      objectReference: {fileID: 0}
-    - target: {fileID: 4224713185007551034, guid: 82619754dc916a4479014483566e0065, type: 3}
-      propertyPath: m_StaticEditorFlags
-      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 5743552365862554601, guid: 82619754dc916a4479014483566e0065, type: 3}
       propertyPath: m_LocalPosition.x
@@ -33637,40 +33586,11 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 7684642050455739920, guid: 82619754dc916a4479014483566e0065, type: 3}
-      propertyPath: m_Layer
-      value: 3
-      objectReference: {fileID: 0}
-    - target: {fileID: 7684642050455739920, guid: 82619754dc916a4479014483566e0065, type: 3}
-      propertyPath: m_StaticEditorFlags
-      value: 2147483647
-      objectReference: {fileID: 0}
-    - target: {fileID: 8150465975484280692, guid: 82619754dc916a4479014483566e0065, type: 3}
-      propertyPath: m_Convex
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8900628506188535916, guid: 82619754dc916a4479014483566e0065, type: 3}
-      propertyPath: m_Convex
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8921530539674761008, guid: 82619754dc916a4479014483566e0065, type: 3}
-      propertyPath: m_Layer
-      value: 3
-      objectReference: {fileID: 0}
-    - target: {fileID: 8921530539674761008, guid: 82619754dc916a4479014483566e0065, type: 3}
-      propertyPath: m_StaticEditorFlags
-      value: 2147483647
-      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 82619754dc916a4479014483566e0065, type: 3}
---- !u!4 &4959219511758768389 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 5743552365862554601, guid: 82619754dc916a4479014483566e0065, type: 3}
-  m_PrefabInstance: {fileID: 4959219511758768388}
-  m_PrefabAsset: {fileID: 0}
 --- !u!23 &4965889427447478185
 MeshRenderer:
   m_ObjectHideFlags: 0

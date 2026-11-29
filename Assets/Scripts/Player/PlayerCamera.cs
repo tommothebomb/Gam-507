@@ -1,7 +1,7 @@
 using Unity.Mathematics;
-using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.InputSystem.DualShock;
 
 public class PlayerCamera : MonoBehaviour
 {
@@ -88,7 +88,7 @@ public class PlayerCamera : MonoBehaviour
             Velocity.x *= 0;
         }*/ //Old code for camera Velocity
 
-        //applie the sensativity
+        //apply the sensitivity
         Velocity = mouseMovement * sensitivity;
         //clamp the speed (might remove this (yeh this isnt needed anymore could come back if we want))
         //Velocity = new Vector2(Mathf.Clamp(Velocity.x, -maxSpeed, maxSpeed), Mathf.Clamp(Velocity.y, -maxSpeed, maxSpeed));
@@ -103,7 +103,5 @@ public class PlayerCamera : MonoBehaviour
         Vector3 clampedOutput = new Vector3(Mathf.Clamp(((OutputRotation.eulerAngles.x + 540 )%360) - 180, yClampMin, yClampMax), OutputRotation.eulerAngles.y, 0);
         //apply the transforms
         CameraPivotPoint.eulerAngles = clampedOutput;
-
-  
     }
 }

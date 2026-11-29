@@ -22,6 +22,7 @@
 					<ChildrenList>
 						<Switch Name="Hard" ID="{D18670D2-18BC-4382-8315-011AA98149C2}"/>
 						<Switch Name="Soft" ID="{2FF8575A-4DFB-4783-AF4F-3FFF4A5B9520}"/>
+						<Switch Name="Plant" ID="{10141940-ACA6-4519-9E3F-EF1CC470FF77}"/>
 					</ChildrenList>
 				</SwitchGroup>
 			</ChildrenList>

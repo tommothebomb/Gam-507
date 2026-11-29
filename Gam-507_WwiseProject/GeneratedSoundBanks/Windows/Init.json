@@ -156,6 +156,12 @@
       "GUID": "{4A48B5C8-F1D3-420A-ACFA-C31FB95EE5B4}",
       "Switches": [
        {
+        "Id": "114672780",
+        "Name": "Plant",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Roscislawa\\FloorMaterial\\Plant",
+        "GUID": "{10141940-ACA6-4519-9E3F-EF1CC470FF77}"
+       },
+       {
         "Id": "670602561",
         "Name": "Soft",
         "ObjectPath": "\\Switches\\Default Work Unit\\Roscislawa\\FloorMaterial\\Soft",
@@ -410,6 +416,6 @@
     ]
    }
   ],
-  "FileHash": "{31E89134-EE4C-7CE4-244C-666158B3F0B1}"
+  "FileHash": "{04954790-C2B7-3FD0-074F-5B7567CCC57A}"
  }
 }

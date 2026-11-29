@@ -81,6 +81,7 @@ namespace AK
             namespace SWITCH
             {
                 static const AkUniqueID HARD = 3599861390U;
+                static const AkUniqueID PLANT = 114672780U;
                 static const AkUniqueID SOFT = 670602561U;
             } // namespace SWITCH
         } // namespace FLOORMATERIAL
