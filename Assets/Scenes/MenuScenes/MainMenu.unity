@@ -1624,6 +1624,11 @@ MonoBehaviour:
   controlsTextAnimator: {fileID: 1631974075}
   creditsHeaderAnimator: {fileID: 348112840}
   creditsTextAnimator: {fileID: 1984845732}
+  startButton: {fileID: 158282006}
+  controlsButton: {fileID: 223746136}
+  creditsButton: {fileID: 1652804128}
+  exitButton: {fileID: 1223363489}
+  returnButton: {fileID: 55881619}
 --- !u!1 &615079254
 GameObject:
   m_ObjectHideFlags: 0
@@ -4597,14 +4602,13 @@ MonoBehaviour:
     HARRISON BANNING
     - ENEMY DESIGN
 
-    JAKUB WINNEK - NARRATIVE DESIGN
+    JAKUB WINNIK - NARRATIVE DESIGN
 
+    MAHIB - UI DESIGN
 
-    SPECIAL THANKS TO:
 
     DAN
-    BAILEY
-
+    BAILEY - BUSINESS CONSULTANT
 
 '
   m_isRightToLeft: 0
