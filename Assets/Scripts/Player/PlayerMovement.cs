@@ -450,6 +450,18 @@ public class PlayerMovement : MonoBehaviour
         {
             if (hit.collider.tag == "Carpet") AkUnitySoundEngine.SetSwitch("FloorMaterial", "Soft", Model.gameObject);
             else AkUnitySoundEngine.SetSwitch("FloorMaterial", "Hard", Model.gameObject);
+            switch (hit.collider.tag)
+            {
+                default:
+                    AkUnitySoundEngine.SetSwitch("FloorMaterial", "Hard", Model.gameObject);
+                    break;
+                case ("Carpet"):
+                    AkUnitySoundEngine.SetSwitch("FloorMaterial", "Soft", Model.gameObject);
+                    break;
+                case ("Plant"):
+                    AkUnitySoundEngine.SetSwitch("FloorMaterial", "Plant", Model.gameObject);
+                    break;
+            }
             remaingAirJumps = additionalAirJump;
             //is grounded
             //check ground normal for slide = on slide// add a downward force to the player

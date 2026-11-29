@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{DFED22DB-9D72-4625-8B20-BFF28FE7B4C7}",
     "Language": "SFX",
-    "Hash": "{267626D8-E5E8-3983-4B3D-86EA12909876}",
+    "Hash": "{8983C3AD-2317-B80E-7E0F-0E3A7D101F14}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Roscislawa\\Kitchen",
     "ShortName": "Kitchen",
     "Path": "Kitchen.bnk",
@@ -21,7 +21,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "GameSounds-037.wav",
-      "CachePath": "A6/{A6F71B23-1D8F-10E9-75FA-0F3249BFBD0F}.wem"
+      "CachePath": "11/{111A896D-FBCD-4240-3DA2-B568698D8DBF}.wem"
      },
      {
       "Id": "75420453",
@@ -229,7 +229,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "GameSounds-036.wav",
-      "CachePath": "F7/{F79ECDCC-AF59-717D-B01E-2C5438FC528A}.wem"
+      "CachePath": "78/{7887B970-D59F-C8FC-276C-DEF6E32F67F8}.wem"
      },
      {
       "Id": "380061265",
@@ -269,7 +269,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "GameSounds-040.wav",
-      "CachePath": "EB/{EB1ED4A2-BB95-0B74-C7AF-852C012FFD75}.wem"
+      "CachePath": "CE/{CEE51045-E312-0912-60EA-C5BA497FDB5D}.wem"
      },
      {
       "Id": "495664148",
@@ -477,7 +477,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "GameSounds-039.wav",
-      "CachePath": "B3/{B3EF5C44-3CF0-97E0-26B2-ABA9BEF208B9}.wem"
+      "CachePath": "F7/{F77205FF-4AF0-6C77-16BF-63B9411DFB50}.wem"
      },
      {
       "Id": "979974951",
@@ -1007,8 +1007,8 @@
       "GUID": "{A5207909-5B56-4CF5-89D6-08E0CBDC5B2E}",
       "MaxAttenuation": "375",
       "DurationType": "OneShot",
-      "DurationMin": "1.2233107",
-      "DurationMax": "1.2233107",
+      "DurationMin": "0.77306",
+      "DurationMax": "0.77306",
       "MediaRefs": [
        {
         "Id": "377712691"
@@ -1022,8 +1022,8 @@
       "GUID": "{752CD8AE-663B-403F-A720-4798490357C5}",
       "MaxAttenuation": "375",
       "DurationType": "OneShot",
-      "DurationMin": "1.3949434",
-      "DurationMax": "1.3949434",
+      "DurationMin": "0.55289",
+      "DurationMax": "0.55289",
       "MediaRefs": [
        {
         "Id": "56960220"
@@ -1052,8 +1052,8 @@
       "GUID": "{85A464B2-949D-431F-B8A9-FFD7EB55696C}",
       "MaxAttenuation": "375",
       "DurationType": "OneShot",
-      "DurationMin": "1.5",
-      "DurationMax": "1.5",
+      "DurationMin": "0.645",
+      "DurationMax": "0.645",
       "MediaRefs": [
        {
         "Id": "963671071"
@@ -1067,8 +1067,8 @@
       "GUID": "{EBB81DC2-27AB-433A-8001-FBFE0BF4C58C}",
       "MaxAttenuation": "375",
       "DurationType": "OneShot",
-      "DurationMin": "1.5",
-      "DurationMax": "1.5",
+      "DurationMin": "0.747",
+      "DurationMax": "0.747",
       "MediaRefs": [
        {
         "Id": "445707285"
@@ -1370,6 +1370,12 @@
       "GUID": "{4A48B5C8-F1D3-420A-ACFA-C31FB95EE5B4}",
       "Switches": [
        {
+        "Id": "114672780",
+        "Name": "Plant",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Roscislawa\\FloorMaterial\\Plant",
+        "GUID": "{10141940-ACA6-4519-9E3F-EF1CC470FF77}"
+       },
+       {
         "Id": "670602561",
         "Name": "Soft",
         "ObjectPath": "\\Switches\\Default Work Unit\\Roscislawa\\FloorMaterial\\Soft",
@@ -1386,6 +1392,6 @@
     ]
    }
   ],
-  "FileHash": "{C764697A-83D8-CE4B-ED52-66532FDABD87}"
+  "FileHash": "{9E0ADE73-63DF-BCD4-22E8-BDF72CF2D467}"
  }
 }
