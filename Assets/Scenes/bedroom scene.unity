@@ -22924,6 +22924,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SpaceShip
       objectReference: {fileID: 0}
+    - target: {fileID: 1325610294268848114, guid: 5bcea4154b1f7114284e792402d3742b, type: 3}
+      propertyPath: player
+      value: 
+      objectReference: {fileID: 978591304}
     - target: {fileID: 3371592692488809491, guid: 5bcea4154b1f7114284e792402d3742b, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
