@@ -37,6 +37,7 @@ public class PlayerAttack : MonoBehaviour
             else if (hit.collider != null && hit.collider.TryGetComponent<ObjectActivator>(out ObjectActivator objectInterractable) == true)
             {
                 objectInterractable.Activate();
+                return;
             }
         }
     }
