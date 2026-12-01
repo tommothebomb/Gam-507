@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{DFED22DB-9D72-4625-8B20-BFF28FE7B4C7}",
     "Language": "SFX",
-    "Hash": "{8983C3AD-2317-B80E-7E0F-0E3A7D101F14}",
+    "Hash": "{C076110A-F863-5607-95BF-E460B643C9C1}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Roscislawa\\Kitchen",
     "ShortName": "Kitchen",
     "Path": "Kitchen.bnk",
@@ -1392,6 +1392,6 @@
     ]
    }
   ],
-  "FileHash": "{9E0ADE73-63DF-BCD4-22E8-BDF72CF2D467}"
+  "FileHash": "{C0AD84FE-AE85-AAB1-65A0-185F8F0EE943}"
  }
 }
