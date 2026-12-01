@@ -14,4 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerStats
   currentScrap: 0
   maxHealth: 25
-  currentHealth: 21.6
+  currentHealth: 25

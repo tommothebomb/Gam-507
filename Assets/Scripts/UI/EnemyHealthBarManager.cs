@@ -11,7 +11,9 @@ public class EnemyHealthBarManager : MonoBehaviour
 
     private void OnEnable()
     {
-        fillArea.SetActive(true);
+        Debug.Log("healthbar enabled");
+        healthBar.value = enemyBase.currentHealth / enemyBase.MaxHealth;
+        fillArea.SetActive(true); 
     }
 
     private void Update()

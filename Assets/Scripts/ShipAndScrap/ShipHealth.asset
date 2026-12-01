@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d2d5b568875e12645ab2b8289bf680f1, type: 3}
   m_Name: ShipHealth
   m_EditorClassIdentifier: Assembly-CSharp::ShipHealth
-  targetHealth: 0
+  targetHealth: 20
   currentHealth: 0

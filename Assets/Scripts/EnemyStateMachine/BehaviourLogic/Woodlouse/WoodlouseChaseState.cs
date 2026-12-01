@@ -14,7 +14,7 @@ public class WoodlouseChaseState : EnemyChaseSOBase
     float moveInterval = 0.5f;
     float moveTimer;
     BoxCollider thisCol;
-    Vector3 sizeWhenRolling = new Vector3(3, 1.5f, 3);
+    Vector3 sizeWhenRolling = new Vector3(1.7f, 1.2f, 1.7f);
 
 
     public override void Initialize(GameObject gameObject, EnemyBase enemyBase)
