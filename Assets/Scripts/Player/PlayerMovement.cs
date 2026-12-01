@@ -163,15 +163,16 @@ public class PlayerMovement : MonoBehaviour
         if (isGrounded)
         {
             currentDir = Vector3.Lerp(currentDir, variable, 0.8f);
+
+            Vector3 tempvariablename = (rb.linearVelocity + (variable * acceleration)) * Movedir.normalized.magnitude;
+            rb.linearVelocity = new Vector3(tempvariablename.x, rb.linearVelocity.y, tempvariablename.z);
         }
         else
         {
             currentDir = Vector3.Lerp(currentDir, variable, 0.05f);
+            rb.linearVelocity += variable * acceleration;
         }
         //get the diffance of currentdir and variable to then rotate current dir to the variable
-
-        rb.linearVelocity = (rb.linearVelocity + (variable * acceleration) * Movedir.normalized.magnitude);
-        //rb.linearVelocity += variable * acceleration;
 
         //speed clamp airborn
         if  (rb.linearVelocity.magnitude > maxSpeed && !isGrounded)
