@@ -2565,7 +2565,7 @@ MonoBehaviour:
   enemyPatrolBase: {fileID: 11400000, guid: f081498ae43b3374b8ee1b69de5831ed, type: 2}
   enemyChaseBase: {fileID: 11400000, guid: fd70c8b8c7f40d64da9d178dee92288c, type: 2}
   enemyAttackBase: {fileID: 11400000, guid: 58ebd464d6bb0b843989e05e787fa63e, type: 2}
-  enemyDeathBase: {fileID: 11400000, guid: 275d868da64d94747b1c1d364db9fe14, type: 2}
+  enemyDeathBase: {fileID: 11400000, guid: 5145cef2a6dcff64c868633ec31c7e0f, type: 2}
   agent: {fileID: 4346149276190903701}
   speed: 20
   turningSpeed: 0

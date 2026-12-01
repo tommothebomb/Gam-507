@@ -237,6 +237,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyHealthBarManager
   enemyBase: {fileID: 0}
   healthBar: {fileID: 8771805430664698902}
+  fillArea: {fileID: 7729461968646822361}
 --- !u!1 &7729461968646822361
 GameObject:
   m_ObjectHideFlags: 0
