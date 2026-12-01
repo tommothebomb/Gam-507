@@ -2077,7 +2077,7 @@ GameObject:
   - component: {fileID: 5860985652944561739}
   - component: {fileID: 7225311736639333647}
   - component: {fileID: 6869705243346986138}
-  m_Layer: 0
+  m_Layer: 11
   m_Name: StuckWeb
   m_TagString: Untagged
   m_Icon: {fileID: 0}

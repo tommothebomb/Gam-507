@@ -30,7 +30,7 @@ public class WebProjectileLogic : MonoBehaviour
     {
         if (collision.gameObject.CompareTag("Player"))
         {
-            enemyBase.player.GetComponent<PlayerMovement>().enabled = false;
+            enemyBase.player.GetComponent<PlayerMovement>().isSticky = true;
             enemyBase.player.GetComponent<Rigidbody>().linearVelocity = Vector3.zero;
             enemyBase.playerStuckWeb.SetActive(true);
             enemyBase.stateMachine.ChangeState(enemyBase.attackState);

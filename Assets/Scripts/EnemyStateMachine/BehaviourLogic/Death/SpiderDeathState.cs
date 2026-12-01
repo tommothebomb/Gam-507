@@ -24,7 +24,7 @@ public class SpiderDeathState : EnemyDeathSOBase
 
         // prevent softlock if die before attack over
         enemyBase.playerStuckWeb.SetActive(false);
-        enemyBase.player.GetComponent<PlayerMovement>().enabled = true;
+        enemyBase.player.GetComponent<PlayerMovement>().isSticky = false;
     }
 
     public override void DoUpdateLogic()
