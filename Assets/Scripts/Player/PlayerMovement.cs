@@ -170,7 +170,7 @@ public class PlayerMovement : MonoBehaviour
         }
         //get the diffance of currentdir and variable to then rotate current dir to the variable
 
-        rb.linearVelocity = rb.linearVelocity + (variable * acceleration);
+        rb.linearVelocity = (rb.linearVelocity + (variable * acceleration) * Movedir.normalized.magnitude);
         //rb.linearVelocity += variable * acceleration;
 
         //speed clamp airborn
