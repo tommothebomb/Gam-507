@@ -25937,7 +25937,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7ba0ad15fa8da5645991ef9ddef73344, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::OvenOpenAnim
-  anim: {fileID: 584355632}
 --- !u!1001 &2063825664
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -31898,6 +31897,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 238090470915857809, guid: c4259866aa3616047b27147ce0a811dc, type: 3}
+      propertyPath: m_Height
+      value: 1.54
+      objectReference: {fileID: 0}
+    - target: {fileID: 238090470915857809, guid: c4259866aa3616047b27147ce0a811dc, type: 3}
+      propertyPath: m_Radius
+      value: 0.65
+      objectReference: {fileID: 0}
+    - target: {fileID: 238090470915857809, guid: c4259866aa3616047b27147ce0a811dc, type: 3}
+      propertyPath: m_Center.y
+      value: 0.31
+      objectReference: {fileID: 0}
     - target: {fileID: 5953729524409913281, guid: c4259866aa3616047b27147ce0a811dc, type: 3}
       propertyPath: m_AnchorMax.x
       value: 0
@@ -37792,10 +37803,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 24ec26ce9611aad408e244d9b236f3d5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CheckEnoughScrap
-  stats: {fileID: 11400000, guid: 1cdac206798e2324b823af0fe450c910, type: 2}
-  numScrapInLevel: 8
-  tooltipObj: {fileID: 574441106}
-  tooltipText: {fileID: 612365532}
 --- !u!1 &8359018209583498496
 GameObject:
   m_ObjectHideFlags: 0
