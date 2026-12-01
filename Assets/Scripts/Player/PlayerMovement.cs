@@ -37,6 +37,7 @@ public class PlayerMovement : MonoBehaviour
     //[SerializeField] Animator animator; //not implented yet
 
     [Header("Jump")]
+    public bool isSticky;
     bool _isGrounded;
     bool isGrounded
     {
@@ -202,7 +203,7 @@ public class PlayerMovement : MonoBehaviour
 
     void Jump()
     {
-        if ((!isGrounded && remaingAirJumps == 0) || IsGrab ) { return; }
+        if ((!isGrounded && remaingAirJumps == 0) || IsGrab || isSticky) { return; }
         AkUnitySoundEngine.PostEvent("Stop_Falling", this.gameObject);
         AkUnitySoundEngine.SetRTPCValue("Falling", 0, this.gameObject);
         remaingAirJumps -= 1;
