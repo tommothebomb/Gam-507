@@ -56,6 +56,7 @@ public class ObjectActivator : MonoBehaviour
     }
     public void Activate()
     {
+        if (eventID != string.Empty || eventID != null)
         AkUnitySoundEngine.PostEvent(eventID, gameObject);
         switch (paramType)
         {
