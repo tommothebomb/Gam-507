@@ -1,5 +1,6 @@
 using UnityEngine;
 
+// Libby/Jordan Script \\
 public class OvenOpenAnim : MonoBehaviour
 {
     [SerializeField] Animator anim;

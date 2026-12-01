@@ -2,6 +2,7 @@ using UnityEngine.SceneManagement;
 using UnityEngine;
 using TMPro;
 
+// Libby/Jordan Script \\
 public class CheckEnoughScrap : MonoBehaviour
 {
     [SerializeField] PlayerStats stats;
