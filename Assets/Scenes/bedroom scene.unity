@@ -19728,14 +19728,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 238090470915857809, guid: c4259866aa3616047b27147ce0a811dc, type: 3}
-      propertyPath: m_Enabled
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 4303204680794493593, guid: c4259866aa3616047b27147ce0a811dc, type: 3}
-      propertyPath: m_Enabled
-      value: 1
-      objectReference: {fileID: 0}
     - target: {fileID: 5953729524409913281, guid: c4259866aa3616047b27147ce0a811dc, type: 3}
       propertyPath: m_AnchorMax.x
       value: 0
@@ -19783,10 +19775,6 @@ PrefabInstance:
     - target: {fileID: 6136609739554089583, guid: c4259866aa3616047b27147ce0a811dc, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6554821064534561331, guid: c4259866aa3616047b27147ce0a811dc, type: 3}
-      propertyPath: m_Layer
-      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 8338834152786199673, guid: c4259866aa3616047b27147ce0a811dc, type: 3}
       propertyPath: m_Name

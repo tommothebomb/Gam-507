@@ -34,6 +34,10 @@ public class PlayerAttack : MonoBehaviour
             {
                 TapObj.ManageTap();
             }
+            else if (hit.collider != null && hit.collider.TryGetComponent<ObjectActivator>(out ObjectActivator objectInterractable) == true)
+            {
+                objectInterractable.Activate();
+            }
         }
     }
     public void AttackCharge()
