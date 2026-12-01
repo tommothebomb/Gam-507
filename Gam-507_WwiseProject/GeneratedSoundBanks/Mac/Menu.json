@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{1D143808-FD1E-4029-86B2-C6BEA4D7005B}",
     "Language": "SFX",
-    "Hash": "{FB0D1F50-FE54-2F6F-39AE-938DEFEFD78B}",
+    "Hash": "{7D0E14B4-D5AD-38EC-09A4-556286D5F5EB}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Menu",
     "ShortName": "Menu",
     "Path": "Menu.bnk",
@@ -73,6 +73,6 @@
     ]
    }
   ],
-  "FileHash": "{EC5E1364-7824-56F8-6214-2FE7F63FBE95}"
+  "FileHash": "{9E882305-146D-EB4A-69DF-D12C24331F82}"
  }
 }

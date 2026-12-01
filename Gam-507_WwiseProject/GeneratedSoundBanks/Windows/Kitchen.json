@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{DFED22DB-9D72-4625-8B20-BFF28FE7B4C7}",
     "Language": "SFX",
-    "Hash": "{50DE417F-B015-AA5E-44A5-A38FAACD745C}",
+    "Hash": "{550E7DA1-3559-6AD7-CE63-D8917947165E}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Roscislawa\\Kitchen",
     "ShortName": "Kitchen",
     "Path": "Kitchen.bnk",
@@ -312,6 +312,14 @@
       "CachePath": "4B/{4BA9CA14-7051-B11A-C08B-DBDB4CB003F7}.wem"
      },
      {
+      "Id": "553738245",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "PlantsEdit-003.wav",
+      "CachePath": "9B/{9BFF8800-42FE-E7F6-84E3-333879960021}.wem"
+     },
+     {
       "Id": "559662226",
       "Language": "SFX",
       "Streaming": "false",
@@ -352,6 +360,14 @@
       "CachePath": "BA/{BA3802F0-8865-637A-330B-C44DC42B907C}.wem"
      },
      {
+      "Id": "595465124",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "PlantsEdit-001.wav",
+      "CachePath": "DD/{DD00E1D1-FF87-5A32-716A-185B1EB0C9A8}.wem"
+     },
+     {
       "Id": "644979800",
       "Language": "SFX",
       "Streaming": "false",
@@ -390,6 +406,14 @@
       "Location": "Memory",
       "ShortName": "GameSounds-055.wav",
       "CachePath": "64/{6414F0A1-74FD-31C8-2097-8D9E19F72F78}.wem"
+     },
+     {
+      "Id": "691674499",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "PlantsEdit-004.wav",
+      "CachePath": "06/{06AA73B4-2A94-2713-C1AA-C6846DCE4CC5}.wem"
      },
      {
       "Id": "702891835",
@@ -470,6 +494,14 @@
       "Location": "Memory",
       "ShortName": "GameSounds-054.wav",
       "CachePath": "CE/{CE5C1B02-F280-DAC8-6BD3-491CB5484121}.wem"
+     },
+     {
+      "Id": "905033473",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "PlantsEdit-002.wav",
+      "CachePath": "34/{34F4E2C6-CD6B-85EB-9C48-5F917699056C}.wem"
      },
      {
       "Id": "963671071",
@@ -799,12 +831,29 @@
       "DurationType": "OneShot",
       "DurationMin": "2",
       "DurationMax": "2",
-      "MediaRefs": [
-       {
-        "Id": "292147062"
-       }
-      ],
       "SwitchContainers": [
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "4274333454",
+         "Id": "114672780",
+         "GUID": "{10141940-ACA6-4519-9E3F-EF1CC470FF77}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "553738245"
+         },
+         {
+          "Id": "595465124"
+         },
+         {
+          "Id": "691674499"
+         },
+         {
+          "Id": "905033473"
+         }
+        ]
+       },
        {
         "SwitchValue": {
          "GroupType": "Switch",
@@ -847,6 +896,33 @@
          },
          {
           "Id": "979974951"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "4274333454",
+         "Id": "114672780",
+         "GUID": "{10141940-ACA6-4519-9E3F-EF1CC470FF77}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "292147062"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "4274333454",
+         "Id": "3599861390",
+         "GUID": "{D18670D2-18BC-4382-8315-011AA98149C2}",
+         "Default": "true"
+        },
+        "MediaRefs": [
+         {
+          "Id": "292147062"
          }
         ]
        }
@@ -1392,6 +1468,6 @@
     ]
    }
   ],
-  "FileHash": "{87C0E167-AD10-C5FF-64DE-15A324F347CA}"
+  "FileHash": "{8C598FD5-5C42-9CE4-6190-9C25CFB9CF42}"
  }
 }
