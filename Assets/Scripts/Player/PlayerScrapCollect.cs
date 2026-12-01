@@ -1,5 +1,6 @@
 using UnityEngine;
 
+// Libby/Jordan Script \\
 public class PlayerScrapCollect : MonoBehaviour, IScrapCollectable
 {
     [SerializeField] PlayerStats stats;

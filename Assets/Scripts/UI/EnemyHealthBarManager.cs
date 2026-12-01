@@ -6,10 +6,18 @@ public class EnemyHealthBarManager : MonoBehaviour
 {
     public EnemyBase enemyBase;
     [SerializeField] Slider healthBar;
+    [SerializeField] GameObject fillArea;
 
+
+    private void OnEnable()
+    {
+        fillArea.SetActive(true);
+    }
 
     private void Update()
     {
         healthBar.value = enemyBase.currentHealth / enemyBase.MaxHealth;
+
+        if (healthBar.value <= 0) fillArea.SetActive(false);
     }
 }
