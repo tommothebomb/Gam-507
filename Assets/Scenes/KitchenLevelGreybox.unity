@@ -19830,7 +19830,7 @@ MonoBehaviour:
   playerStats: {fileID: 11400000, guid: 1cdac206798e2324b823af0fe450c910, type: 2}
   maxHealth: 25
   shipHealth: {fileID: 11400000, guid: dad983ec47adf834babd1314fc606bbb, type: 2}
-  targetHealth: 17
+  targetHealth: 18
 --- !u!4 &1280881750
 Transform:
   m_ObjectHideFlags: 0
@@ -26835,6 +26835,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7ba0ad15fa8da5645991ef9ddef73344, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::OvenOpenAnim
+  anim: {fileID: 584355632}
 --- !u!1001 &2063825664
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -38870,6 +38871,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 24ec26ce9611aad408e244d9b236f3d5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CheckEnoughScrap
+  stats: {fileID: 11400000, guid: 1cdac206798e2324b823af0fe450c910, type: 2}
+  numScrapInLevel: 8
+  tooltipObj: {fileID: 574441106}
+  tooltipText: {fileID: 612365532}
 --- !u!1 &8359018209583498496
 GameObject:
   m_ObjectHideFlags: 0
