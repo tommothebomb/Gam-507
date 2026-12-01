@@ -168,10 +168,10 @@ public class PlayerMovement : MonoBehaviour
         {
             currentDir = Vector3.Lerp(currentDir, variable, 0.05f);
         }
-            //get the diffance of currentdir and variable to then rotate current dir to the variable
+        //get the diffance of currentdir and variable to then rotate current dir to the variable
 
-
-        rb.linearVelocity += variable * acceleration;
+        rb.linearVelocity = rb.linearVelocity + (variable * acceleration);
+        //rb.linearVelocity += variable * acceleration;
 
         //speed clamp airborn
         if  (rb.linearVelocity.magnitude > maxSpeed && !isGrounded)
