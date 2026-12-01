@@ -1,6 +1,73 @@
 <?xml version="1.0" encoding="utf-8"?>
-<WwiseDocument Type="WorkUnit" ID="{F2B83834-A6F8-4026-A30C-90A3030D106A}" SchemaVersion="133" RootDocumentID="{83CBD218-E0E1-43EE-9629-B9FB02393905}" ParentDocumentID="{83CBD218-E0E1-43EE-9629-B9FB02393905}">
+<WwiseDocument Type="WorkUnit" ID="{F2B83834-A6F8-4026-A30C-90A3030D106A}" SchemaVersion="133">
 	<Conversions>
-		<WorkUnit Name="Roscislawa" ID="{F2B83834-A6F8-4026-A30C-90A3030D106A}" OwnerID="{83CBD218-E0E1-43EE-9629-B9FB02393905}" PersistMode="Nested"/>
+		<WorkUnit Name="Roscislawa" ID="{F2B83834-A6F8-4026-A30C-90A3030D106A}" PersistMode="Standalone">
+			<ChildrenList>
+				<Conversion Name="new" ID="{6EF38D0D-ED3C-4DA7-AAAE-6C0ECB0BA098}">
+					<PropertyList>
+						<Property Name="Channels" Type="int32">
+							<ValueList>
+								<Value Platform="Linux">4</Value>
+								<Value Platform="Mac">4</Value>
+								<Value Platform="Win32">4</Value>
+								<Value Platform="Windows">4</Value>
+							</ValueList>
+						</Property>
+						<Property Name="LRMix" Type="Real64">
+							<ValueList>
+								<Value Platform="Linux">0</Value>
+								<Value Platform="Mac">0</Value>
+								<Value Platform="Win32">0</Value>
+								<Value Platform="Windows">0</Value>
+							</ValueList>
+						</Property>
+						<Property Name="MaxSampleRate" Type="int32">
+							<ValueList>
+								<Value Platform="Linux">48000</Value>
+								<Value Platform="Mac">48000</Value>
+								<Value Platform="Win32">48000</Value>
+								<Value Platform="Windows">44100</Value>
+							</ValueList>
+						</Property>
+						<Property Name="MinSampleRate" Type="int32">
+							<ValueList>
+								<Value Platform="Linux">0</Value>
+								<Value Platform="Mac">0</Value>
+								<Value Platform="Win32">0</Value>
+								<Value Platform="Windows">0</Value>
+							</ValueList>
+						</Property>
+						<Property Name="SampleRate" Type="int32">
+							<ValueList>
+								<Value Platform="Linux">0</Value>
+								<Value Platform="Mac">0</Value>
+								<Value Platform="Win32">0</Value>
+								<Value Platform="Windows">0</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ConversionPluginInfoList>
+						<ConversionPluginInfo Platform="Linux">
+							<ConversionPlugin Name="" ID="{7A19FAD7-CA09-4014-91D0-D297D3456616}" PluginName="PCM" CompanyID="0" PluginID="1"/>
+						</ConversionPluginInfo>
+						<ConversionPluginInfo Platform="Mac">
+							<ConversionPlugin Name="" ID="{6763DBEC-3532-4FCE-9A75-8A2FFBA0F796}" PluginName="PCM" CompanyID="0" PluginID="1"/>
+						</ConversionPluginInfo>
+						<ConversionPluginInfo Platform="Win32">
+							<ConversionPlugin Name="" ID="{27BA8E1A-218F-4F59-9889-36DA0AC6569C}" PluginName="PCM" CompanyID="0" PluginID="1"/>
+						</ConversionPluginInfo>
+						<ConversionPluginInfo Platform="Windows">
+							<ConversionPlugin Name="" ID="{B9B8C9ED-763E-4556-9A26-06A7D691B812}" PluginName="Vorbis" CompanyID="0" PluginID="4">
+								<PropertyList>
+									<Property Name="BitrateManagmentMode" Type="int32" Value="1"/>
+									<Property Name="EnableMaximumBitrate" Type="bool" Value="True"/>
+									<Property Name="MaximumBitrate" Type="Real32" Value="96"/>
+								</PropertyList>
+							</ConversionPlugin>
+						</ConversionPluginInfo>
+					</ConversionPluginInfoList>
+				</Conversion>
+			</ChildrenList>
+		</WorkUnit>
 	</Conversions>
 </WwiseDocument>

@@ -9,6 +9,7 @@
 							<ValueList>
 								<Value Platform="Linux">4</Value>
 								<Value Platform="Mac">4</Value>
+								<Value Platform="Win32">4</Value>
 								<Value Platform="Windows">4</Value>
 							</ValueList>
 						</Property>
@@ -16,6 +17,7 @@
 							<ValueList>
 								<Value Platform="Linux">0</Value>
 								<Value Platform="Mac">0</Value>
+								<Value Platform="Win32">0</Value>
 								<Value Platform="Windows">0</Value>
 							</ValueList>
 						</Property>
@@ -23,6 +25,7 @@
 							<ValueList>
 								<Value Platform="Linux">48000</Value>
 								<Value Platform="Mac">48000</Value>
+								<Value Platform="Win32">48000</Value>
 								<Value Platform="Windows">48000</Value>
 							</ValueList>
 						</Property>
@@ -30,6 +33,7 @@
 							<ValueList>
 								<Value Platform="Linux">0</Value>
 								<Value Platform="Mac">0</Value>
+								<Value Platform="Win32">0</Value>
 								<Value Platform="Windows">0</Value>
 							</ValueList>
 						</Property>
@@ -37,6 +41,7 @@
 							<ValueList>
 								<Value Platform="Linux">0</Value>
 								<Value Platform="Mac">0</Value>
+								<Value Platform="Win32">0</Value>
 								<Value Platform="Windows">0</Value>
 							</ValueList>
 						</Property>
@@ -48,12 +53,14 @@
 						<ConversionPluginInfo Platform="Mac">
 							<ConversionPlugin Name="" ID="{AD67F381-0EC3-44A2-B6EF-C0B22EBFD018}" PluginName="PCM" CompanyID="0" PluginID="1"/>
 						</ConversionPluginInfo>
+						<ConversionPluginInfo Platform="Win32">
+							<ConversionPlugin Name="" ID="{E042010A-AFDA-4B87-A7FB-9566446D79B3}" PluginName="PCM" CompanyID="0" PluginID="1"/>
+						</ConversionPluginInfo>
 						<ConversionPluginInfo Platform="Windows">
 							<ConversionPlugin Name="" ID="{FFD1FE01-0897-443B-BDE7-38631085CB78}" PluginName="PCM" CompanyID="0" PluginID="1"/>
 						</ConversionPluginInfo>
 					</ConversionPluginInfoList>
 				</Conversion>
-				<WorkUnit Name="Roscislawa" ID="{F2B83834-A6F8-4026-A30C-90A3030D106A}" PersistMode="Reference"/>
 			</ChildrenList>
 		</WorkUnit>
 	</Conversions>

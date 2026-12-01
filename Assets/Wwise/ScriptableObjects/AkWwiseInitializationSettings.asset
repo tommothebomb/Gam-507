@@ -15,10 +15,12 @@ MonoBehaviour:
   PlatformSettingsNameList:
   - Linux
   - Mac
+  - Win32
   - Windows
   PlatformSettingsList:
   - {fileID: 11400000, guid: 02a7069d96fb7294ab52b0f3e5b56d71, type: 2}
   - {fileID: 11400000, guid: 54f15cdae3500b846844cdb21a1b9b8b, type: 2}
+  - {fileID: 11400000, guid: db04b34dbd7bfe44c9269861e7a302ea, type: 2}
   - {fileID: 11400000, guid: b9b03836495726c49a904d44a40283c1, type: 2}
   InvalidReferencePlatforms: []
   UserSettings:

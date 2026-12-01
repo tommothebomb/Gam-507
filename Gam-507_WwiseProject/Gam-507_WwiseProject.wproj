@@ -1,10 +1,11 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<WwiseDocument Type="Project" SchemaVersion="133" WwiseVersion="v2025.1.7" WwiseBuild="9143">
+<WwiseDocument Type="Project" SchemaVersion="133" WwiseVersion="v2025.1.8" WwiseBuild="9170">
 	<ProjectInfo>
 		<Project Name="Gam-507_WwiseProject" ID="{1280F5D7-CCB5-4E17-91B0-7E416B643E7C}">
 			<Platforms>
 				<Platform Name="Linux" ReferencePlatform="Linux" ID="{3A56195E-A1C4-44AF-A724-F307F3D3EFBB}" />
 				<Platform Name="Mac" ReferencePlatform="Mac" ID="{A4F37BE7-9AA8-485F-9A06-142A1EDBCE4D}" />
+				<Platform Name="Win32" ReferencePlatform="Windows" ID="{6A048578-A0FC-4DBD-9FC2-3D6B7DD261BA}" />
 				<Platform Name="Windows" ReferencePlatform="Windows" ID="{CF4C6980-7877-4E2C-B17C-73A57B7D9001}" />
 			</Platforms>
 			<LanguageList>
@@ -14,25 +15,38 @@
 				<Language Name="SFX" ID="{476A2C42-0DC5-4F98-B043-BBF35CB3F5FD}" />
 			</LanguageList>
 			<PropertyList>
+				<Property Name="AutoSoundBankEnabled" Type="bool" Value="True" />
 				<Property Name="ExternalSourcesInputPath" Type="string">
 					<ValueList>
 						<Value Platform="Linux"></Value>
 						<Value Platform="Mac"></Value>
+						<Value Platform="Win32"></Value>
 						<Value Platform="Windows"></Value>
 					</ValueList>
 				</Property>
 				<Property Name="ExternalSourcesOutputPath" Type="string">
 					<ValueList>
-						<Value Platform="Linux">GeneratedSoundBanks\Linux\</Value>
-						<Value Platform="Mac">GeneratedSoundBanks\Mac\</Value>
-						<Value Platform="Windows">GeneratedSoundBanks\Windows\</Value>
+						<Value Platform="Linux">..\Assets\GeneratedSoundBanks\Linux\</Value>
+						<Value Platform="Mac">..\Assets\GeneratedSoundBanks\Mac\</Value>
+						<Value Platform="Win32">..\Assets\GeneratedSoundBanks\Win32\</Value>
+						<Value Platform="Windows">..\Assets\GeneratedSoundBanks\Windows\</Value>
 					</ValueList>
 				</Property>
-				<Property Name="SoundBankGenerateEstimatedDuration" Type="bool" Value="True" /><Property Name="GenerateSoundBankXML" Type="bool" Value="False" /><Property Name="SoundBankGenerateHeaderFile" Type="bool" Value="True" /><Property Name="SoundBankGenerateMaxAttenuationInfo" Type="bool" Value="True" /><Property Name="GenerateSoundBankJSON" Type="bool" Value="True" /><Property Name="SoundBankGeneratePrintGUID" Type="bool" Value="True" /><Property Name="SoundBankGeneratePrintPath" Type="bool" Value="True" /><Property Name="AutoSoundBankEnabled" Type="bool" Value="True" /><Property Name="SoundBankHeaderFilePath" Type="string" Value="GeneratedSoundBanks/" />
+				<Property Name="GlobalVoiceInstancesLimit" Type="int16">
+					<ValueList>
+						<Value Platform="Linux">256</Value>
+						<Value Platform="Mac">256</Value>
+						<Value Platform="Win32">256</Value>
+						<Value Platform="Windows">256</Value>
+					</ValueList>
+				</Property>
+				<Property Name="SoundBankGenerateHeaderFile" Type="bool" Value="True" />
+				<Property Name="SoundBankGenerateEstimatedDuration" Type="bool" Value="True" /><Property Name="SoundBankHeaderFilePath" Type="string" Value="..\Assets\StreamingAssets\Audio\GeneratedSoundBanks\" />
 				<Property Name="SoundBankPaths" Type="string">
 					<ValueList>
 						<Value Platform="Linux">GeneratedSoundBanks\Linux\</Value>
 						<Value Platform="Mac">GeneratedSoundBanks\Mac\</Value>
+						<Value Platform="Win32">GeneratedSoundBanks\Win32\</Value>
 						<Value Platform="Windows">GeneratedSoundBanks\Windows\</Value>
 					</ValueList>
 				</Property>
@@ -40,6 +54,7 @@
 					<ValueList>
 						<Value Platform="Linux"></Value>
 						<Value Platform="Mac"></Value>
+						<Value Platform="Win32"></Value>
 						<Value Platform="Windows"></Value>
 					</ValueList>
 				</Property>
@@ -47,6 +62,7 @@
 					<ValueList>
 						<Value Platform="Linux"></Value>
 						<Value Platform="Mac"></Value>
+						<Value Platform="Win32"></Value>
 						<Value Platform="Windows"></Value>
 					</ValueList>
 				</Property>
@@ -54,6 +70,7 @@
 					<ValueList>
 						<Value Platform="Linux"></Value>
 						<Value Platform="Mac"></Value>
+						<Value Platform="Win32"></Value>
 						<Value Platform="Windows"></Value>
 					</ValueList>
 				</Property>
@@ -61,7 +78,16 @@
 					<ValueList>
 						<Value Platform="Linux"></Value>
 						<Value Platform="Mac"></Value>
+						<Value Platform="Win32"></Value>
 						<Value Platform="Windows"></Value>
+					</ValueList>
+				</Property>
+				<Property Name="VolumeThreshold" Type="Real64">
+					<ValueList>
+						<Value Platform="Linux">-80</Value>
+						<Value Platform="Mac">-80</Value>
+						<Value Platform="Win32">-80</Value>
+						<Value Platform="Windows">-80</Value>
 					</ValueList>
 				</Property>
 				<Property Name="WwiseVersionWhenCreated" Type="string" Value="Branch=wwise_v2025.1.7|Build=9143|VersionName=v2025.1.7|Config=Release" />
@@ -862,7 +888,7 @@
 						</Property>
 						<Property Name="ExternalSourcesOutputPath" Type="string">
 							<ValueList>
-								<Value></Value>
+								<Value>..\Assets\GeneratedSoundBanks\</Value>
 							</ValueList>
 						</Property>
 						<Property Name="FilterBehavior" Type="int16">
@@ -1002,7 +1028,7 @@
 						</Property>
 						<Property Name="SoundBankPaths" Type="string">
 							<ValueList>
-								<Value></Value>
+								<Value>GeneratedSoundBanks\</Value>
 							</ValueList>
 						</Property>
 						<Property Name="SoundBankPostGenerateCustomCmdDescription" Type="string">
@@ -6800,7 +6826,7 @@
 						</Property>
 						<Property Name="ExternalSourcesOutputPath" Type="string">
 							<ValueList>
-								<Value></Value>
+								<Value>..\Assets\GeneratedSoundBanks\</Value>
 							</ValueList>
 						</Property>
 						<Property Name="ExternalSourcesOverrideInputPath" Type="bool">
@@ -6930,7 +6956,7 @@
 						</Property>
 						<Property Name="SoundBankPaths" Type="string">
 							<ValueList>
-								<Value></Value>
+								<Value>GeneratedSoundBanks\</Value>
 							</ValueList>
 						</Property>
 						<Property Name="SoundBankPostGenerateCustomCmdDescription" Type="string">
