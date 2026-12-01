@@ -30,9 +30,11 @@ public class WebProjectileLogic : MonoBehaviour
     {
         if (collision.gameObject.CompareTag("Player"))
         {
-            enemyBase.player.GetComponent<PlayerMovement>().isSticky = true;
-            enemyBase.player.GetComponent<Rigidbody>().linearVelocity = Vector3.zero;
             enemyBase.playerStuckWeb.SetActive(true);
+            PlayerMovement pm = enemyBase.player.GetComponent<PlayerMovement>();
+            pm.isSticky = true;
+            pm.enabled = false;
+            enemyBase.player.GetComponent<Rigidbody>().linearVelocity = Vector3.zero;
             enemyBase.stateMachine.ChangeState(enemyBase.attackState);
             FadeWebThenSetInactive();
         }
