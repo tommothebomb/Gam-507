@@ -59,7 +59,7 @@ public class SpiderAttackState : EnemyAttackSOBase
             MoveBack();
 
             enemyBase.playerStuckWeb.SetActive(false);
-            enemyBase.player.GetComponent<PlayerMovement>().enabled = true;
+            enemyBase.player.GetComponent<PlayerMovement>().isSticky = false;
         }
     }
 }
