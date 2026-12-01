@@ -1,21 +1,33 @@
+using UnityEditor;
 using UnityEngine;
 
 public class ObjectActivator : MonoBehaviour
 {
     Animator anim;
+    //[ConditionalField(nameof(spawnMethod), false,SpawningMethod.Delay)]
+    public bool ignoreActivation = false;
+    public GameObject activatableObject;
+    [Header("Activation Settings")]
     public string parameter;
     public parameterType paramType;
     public bool boolSet = true;
     public int intSet = 0;
     public float floatSet = 0f;
+
+    [Header("Audio Settings")]
+    public string eventID;
+    bool playedEvent = false;
+
     public enum parameterType
     {
         _trigger,
         _bool,
         _float,
         _int,
+        _null
     }
-    public enum materialType{
+    public enum materialType
+    {
         wood,
         metal,
         plastic,
@@ -42,23 +54,35 @@ public class ObjectActivator : MonoBehaviour
                 " please fix your heirarchy, even just three checks is too much.");
         }
     }
-    public void Activate( )
+    public void Activate()
     {
-        Debug.Log("test, remove later.");
+        AkUnitySoundEngine.PostEvent(eventID, gameObject);
         switch (paramType)
         {
             case parameterType._trigger:
                 anim.SetTrigger(parameter);
+                ActivateOther();
                 break;
             case parameterType._bool:
                 anim.SetBool(parameter, boolSet);
+                ActivateOther();
                 break;
             case parameterType._float:
                 anim.SetFloat(parameter, floatSet);
+                ActivateOther();
                 break;
             case parameterType._int:
                 anim.SetInteger(parameter, intSet);
+                ActivateOther();
                 break;
+            case parameterType._null:
+                return;
         }
+    }
+    public void ActivateOther()
+    {
+        if (activatableObject != null)
+            activatableObject.GetComponent<ObjectActivator>().Activate();
+        else return;
     }
 }
