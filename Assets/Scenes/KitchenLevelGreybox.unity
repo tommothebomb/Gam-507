@@ -5117,8 +5117,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 36.56703, y: 13.33, z: 8.151234}
-  m_Center: {x: 0.000031130443, y: 7.9, z: 0.0000013658666}
+  m_Size: {x: 36.56703, y: 18.6, z: 8.151234}
+  m_Center: {x: 0.000031130443, y: 5.2, z: 0.0000013658666}
 --- !u!65 &375676630
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -6240,7 +6240,7 @@ GameObject:
   - component: {fileID: 509054899}
   - component: {fileID: 509054901}
   - component: {fileID: 509054900}
-  m_Layer: 3
+  m_Layer: 0
   m_Name: Particle System
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -30661,7 +30661,7 @@ GameObject:
   - component: {fileID: 7702344312318695790}
   - component: {fileID: 6720265180024634858}
   - component: {fileID: 736915571351757304}
-  m_Layer: 3
+  m_Layer: 0
   m_Name: tap faucet control thingy
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -33271,7 +33271,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2461751646815969640}
-  m_Layer: 3
+  m_Layer: 0
   m_Name: tap_control
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -38294,7 +38294,7 @@ GameObject:
   - component: {fileID: 6365442406455355653}
   - component: {fileID: 157581858}
   - component: {fileID: 157581857}
-  m_Layer: 3
+  m_Layer: 0
   m_Name: tap
   m_TagString: Untagged
   m_Icon: {fileID: 0}
