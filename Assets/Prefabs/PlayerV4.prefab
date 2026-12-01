@@ -2689,7 +2689,7 @@ MonoBehaviour:
   camMinDistance: -3
   camLayerMask:
     serializedVersion: 2
-    m_Bits: 63
+    m_Bits: 1727
   cameraAutoZoomSpeed: 0.1
   mouseMovement: {x: 0, y: 0}
   yClampMin: -30
@@ -2720,7 +2720,7 @@ MonoBehaviour:
   jumpForce: 1000
   GroundMask:
     serializedVersion: 2
-    m_Bits: 9
+    m_Bits: 1033
   additionalAirJump: 1
   IsGrab: 0
   grabPoint: {x: 0, y: 0, z: 0}

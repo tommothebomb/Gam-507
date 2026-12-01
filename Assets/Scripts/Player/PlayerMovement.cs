@@ -37,6 +37,7 @@ public class PlayerMovement : MonoBehaviour
     //[SerializeField] Animator animator; //not implented yet
 
     [Header("Jump")]
+    public bool isSticky;
     bool _isGrounded;
     bool isGrounded
     {
@@ -163,15 +164,16 @@ public class PlayerMovement : MonoBehaviour
         if (isGrounded)
         {
             currentDir = Vector3.Lerp(currentDir, variable, 0.8f);
+
+            Vector3 tempvariablename = (rb.linearVelocity + (variable * acceleration)) * Movedir.normalized.magnitude;
+            rb.linearVelocity = new Vector3(tempvariablename.x, rb.linearVelocity.y, tempvariablename.z);
         }
         else
         {
             currentDir = Vector3.Lerp(currentDir, variable, 0.05f);
+            rb.linearVelocity += variable * acceleration;
         }
-            //get the diffance of currentdir and variable to then rotate current dir to the variable
-
-
-        rb.linearVelocity += variable * acceleration;
+        //get the diffance of currentdir and variable to then rotate current dir to the variable
 
         //speed clamp airborn
         if  (rb.linearVelocity.magnitude > maxSpeed && !isGrounded)
@@ -201,7 +203,7 @@ public class PlayerMovement : MonoBehaviour
 
     void Jump()
     {
-        if ((!isGrounded && remaingAirJumps == 0) || IsGrab ) { return; }
+        if ((!isGrounded && remaingAirJumps <= 0) || IsGrab || isSticky) { return; }
         AkUnitySoundEngine.PostEvent("Stop_Falling", this.gameObject);
         AkUnitySoundEngine.SetRTPCValue("Falling", 0, this.gameObject);
         remaingAirJumps -= 1;
