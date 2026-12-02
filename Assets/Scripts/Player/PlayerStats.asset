@@ -12,6 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 004064bd043b1ad4884ec6d8f1ef0150, type: 3}
   m_Name: PlayerStats
   m_EditorClassIdentifier: Assembly-CSharp::PlayerStats
-  currentScrap: 0
+  currentScrap: 8
   maxHealth: 25
   currentHealth: 25

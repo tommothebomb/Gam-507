@@ -57,6 +57,7 @@ public class ShipRepair : MonoBehaviour
 
         if (shipHealth.currentHealth >= shipHealth.targetHealth)
         {
+            Cursor.lockState = CursorLockMode.Confined;
             SceneManager.LoadScene("WinScene");
         }
     }

@@ -13,6 +13,7 @@ public class PlayerHealthManager : MonoBehaviour, IDamageable
         Debug.Log(stats.currentHealth);
         if (stats.currentHealth <= 0)
         {
+            Cursor.lockState = CursorLockMode.Confined;
             SceneManager.LoadScene("LoseScene");
         }
     }
