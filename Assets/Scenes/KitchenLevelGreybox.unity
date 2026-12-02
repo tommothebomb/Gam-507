@@ -5290,7 +5290,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: '[e] Go to bedroom'
+  m_text: '[F] Go to bedroom'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 3f3bdeaa6c555cf4d81811aa527f06b3, type: 2}
   m_sharedMaterial: {fileID: 2813224064201795634, guid: 3f3bdeaa6c555cf4d81811aa527f06b3, type: 2}
@@ -26956,7 +26956,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &2035251682
 MonoBehaviour:
   m_ObjectHideFlags: 0
