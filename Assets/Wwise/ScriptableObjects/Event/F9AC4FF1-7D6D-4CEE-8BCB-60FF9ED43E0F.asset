@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 39b64753bb6312b4f8aea5f6a5d907be, type: 3}
+  m_Name: F9AC4FF1-7D6D-4CEE-8BCB-60FF9ED43E0F
+  m_EditorClassIdentifier: AK.Wwise.Unity.API.WwiseTypes::WwiseEventReference
+  objectName: Play_Kitchen_roomtone
+  id: 209112860
+  guid: F9AC4FF1-7D6D-4CEE-8BCB-60FF9ED43E0F
+  IsInUserDefinedSoundBank: 1

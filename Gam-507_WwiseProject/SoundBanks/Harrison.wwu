@@ -6,6 +6,10 @@
 				<SoundBank Name="Bedroom" ID="{46FC21D0-145C-4EFF-ADD9-C46AB5F68927}">
 					<ObjectInclusionList>
 						<ObjectRef Name="BedroomMusicEvent" ID="{7B2225CB-9C49-403F-8C90-D18840082163}" WorkUnitID="{0653EA8E-19B9-4395-B257-AEFA6826B14B}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_RatSteps" ID="{4F9BBB1C-9548-40A4-870C-E33DB7616EA8}" WorkUnitID="{74F1AC57-4414-4F41-8AC6-ECA2262979AA}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_Bedroom_roomtone" ID="{0B01126C-DA51-4A1E-933B-57D939CE1CFB}" WorkUnitID="{74F1AC57-4414-4F41-8AC6-ECA2262979AA}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_SpiderDeath" ID="{FDF192A6-EC48-4ABD-9357-7E88458EEF87}" WorkUnitID="{74F1AC57-4414-4F41-8AC6-ECA2262979AA}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_RatDeath" ID="{04055CA1-6E32-4DCA-BE88-DADD882EB673}" WorkUnitID="{74F1AC57-4414-4F41-8AC6-ECA2262979AA}" Origin="Manual" Filter="7"/>
 					</ObjectInclusionList>
 					<ObjectExclusionList/>
 					<GameSyncExclusionList/>

@@ -268,6 +268,7 @@ GameObject:
   - component: {fileID: 1937156783922223618}
   - component: {fileID: 5666454886192290234}
   - component: {fileID: 7558078731431218075}
+  - component: {fileID: 3453446974507269901}
   m_Layer: 0
   m_Name: Woodlouse
   m_TagString: Enemy
@@ -432,6 +433,28 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: edc6688768773334b90f8d903fbd968f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HitColliderCheck
+--- !u!114 &3453446974507269901
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1925883793134320954}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7a1834aa25d597f4682a8bd72193fb68, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ObjectActivator
+  ignoreActivation: 1
+  activatableObject: {fileID: 0}
+  parameter: 
+  paramType: 4
+  boolSet: 1
+  intSet: 0
+  floatSet: 0
+  eventID: 
+  eventID2:
+  - Play_EnemyHardSteps
 --- !u!1 &2127662755663328787
 GameObject:
   m_ObjectHideFlags: 0

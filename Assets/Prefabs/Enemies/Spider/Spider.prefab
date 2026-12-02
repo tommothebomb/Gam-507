@@ -2467,6 +2467,7 @@ GameObject:
   - component: {fileID: 4346149276190903701}
   - component: {fileID: 7484457934383947461}
   - component: {fileID: 720966031467725266}
+  - component: {fileID: 7599285070951162618}
   m_Layer: 0
   m_Name: Spider
   m_TagString: Enemy
@@ -2627,6 +2628,29 @@ MonoBehaviour:
   animator: {fileID: 108450702178249932}
   isMoving: 0
   isAttacking: 0
+--- !u!114 &7599285070951162618
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6087190533333980479}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7a1834aa25d597f4682a8bd72193fb68, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ObjectActivator
+  ignoreActivation: 1
+  activatableObject: {fileID: 0}
+  parameter: 
+  paramType: 4
+  boolSet: 1
+  intSet: 0
+  floatSet: 0
+  eventID: 
+  eventID2:
+  - Play_EnemyHardSteps
+  - Play_SpiderDeath
 --- !u!1 &6093615012021296774
 GameObject:
   m_ObjectHideFlags: 0

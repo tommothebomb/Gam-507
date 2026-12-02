@@ -1537,6 +1537,135 @@
 										</Sound>
 									</ChildrenList>
 								</Folder>
+								<Sound Name="OvenOpen" ID="{BC6AEC4D-FB50-47E2-87EF-95B34C702DD7}" ShortID="830850547">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{83CBD218-E0E1-43EE-9629-B9FB02393905}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="SFX" ID="{4E6FBD19-E879-4582-9F30-0B432B4EA021}" WorkUnitID="{7C587F03-5BC9-4AD5-8F79-07FF532F866D}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="untitled-036" ID="{F02952BA-982E-422A-A53B-58A7CB07C2E9}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.042"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.7365"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="0.462"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>untitled-036.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="527736975"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="untitled-036" ID="{F02952BA-982E-422A-A53B-58A7CB07C2E9}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Broom" ID="{63C845A9-A76B-435C-927F-6911073ED7DC}" ShortID="134317543">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{83CBD218-E0E1-43EE-9629-B9FB02393905}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7C587F03-5BC9-4AD5-8F79-07FF532F866D}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="untitled-037" ID="{D9E119B9-6368-4066-8F8D-3A2C33D7EB57}">
+											<Language>SFX</Language>
+											<AudioFile>untitled-037.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="169825316"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="untitled-037" ID="{D9E119B9-6368-4066-8F8D-3A2C33D7EB57}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</Folder>
+						<Folder Name="Ambients" ID="{BB753D93-0556-45B3-9A89-9871B1E32AD1}" ShortID="1038132089">
+							<ChildrenList>
+								<Sound Name="Kitchen roomtone" ID="{F84544B7-D625-4C7D-8CE1-EE3DB82D5D58}" ShortID="892408216">
+									<PropertyList>
+										<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{83CBD218-E0E1-43EE-9629-B9FB02393905}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Ambience" ID="{B23447F3-6EDD-4D1F-A9E8-01A71657CB23}" WorkUnitID="{7C587F03-5BC9-4AD5-8F79-07FF532F866D}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Kitchen roomtone" ID="{9B64A1D1-5B6E-4F71-9BAB-7B607048975B}">
+											<Language>SFX</Language>
+											<AudioFile>Kitchen roomtone.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="358609925"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Kitchen roomtone" ID="{9B64A1D1-5B6E-4F71-9BAB-7B607048975B}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Spaceship ambience" ID="{B8690EE1-CFC7-422E-92F4-EBA659595066}" ShortID="384274126">
+									<PropertyList>
+										<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{83CBD218-E0E1-43EE-9629-B9FB02393905}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Ambience" ID="{B23447F3-6EDD-4D1F-A9E8-01A71657CB23}" WorkUnitID="{7C587F03-5BC9-4AD5-8F79-07FF532F866D}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Spaceship ambience" ID="{7B6D6121-AE88-418C-96CF-D2C311EFC754}">
+											<Language>SFX</Language>
+											<AudioFile>Spaceship ambience.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="815830898"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Spaceship ambience" ID="{7B6D6121-AE88-418C-96CF-D2C311EFC754}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Bedroom roomtone" ID="{046F0F00-F9FD-4F14-8ADF-D3D01BF061A3}" ShortID="177991986">
+									<PropertyList>
+										<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{83CBD218-E0E1-43EE-9629-B9FB02393905}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Ambience" ID="{B23447F3-6EDD-4D1F-A9E8-01A71657CB23}" WorkUnitID="{7C587F03-5BC9-4AD5-8F79-07FF532F866D}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Bedroom roomtone" ID="{331EEA0F-46EE-443C-A5F7-5B1F97D9BB3E}">
+											<Language>SFX</Language>
+											<AudioFile>Bedroom roomtone.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="1063182066"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Bedroom roomtone" ID="{331EEA0F-46EE-443C-A5F7-5B1F97D9BB3E}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
 							</ChildrenList>
 						</Folder>
 					</ChildrenList>
@@ -1924,7 +2053,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{83CBD218-E0E1-43EE-9629-B9FB02393905}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7C587F03-5BC9-4AD5-8F79-07FF532F866D}"/>
+									<ObjectRef Name="SFX" ID="{4E6FBD19-E879-4582-9F30-0B432B4EA021}" WorkUnitID="{7C587F03-5BC9-4AD5-8F79-07FF532F866D}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -2530,7 +2659,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{83CBD218-E0E1-43EE-9629-B9FB02393905}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7C587F03-5BC9-4AD5-8F79-07FF532F866D}"/>
+									<ObjectRef Name="SFX" ID="{4E6FBD19-E879-4582-9F30-0B432B4EA021}" WorkUnitID="{7C587F03-5BC9-4AD5-8F79-07FF532F866D}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -2787,7 +2916,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{83CBD218-E0E1-43EE-9629-B9FB02393905}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7C587F03-5BC9-4AD5-8F79-07FF532F866D}"/>
+									<ObjectRef Name="SFX" ID="{4E6FBD19-E879-4582-9F30-0B432B4EA021}" WorkUnitID="{7C587F03-5BC9-4AD5-8F79-07FF532F866D}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -3358,7 +3487,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{83CBD218-E0E1-43EE-9629-B9FB02393905}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7C587F03-5BC9-4AD5-8F79-07FF532F866D}"/>
+									<ObjectRef Name="SFX" ID="{4E6FBD19-E879-4582-9F30-0B432B4EA021}" WorkUnitID="{7C587F03-5BC9-4AD5-8F79-07FF532F866D}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -3451,12 +3580,21 @@
 							</ActiveSourceList>
 						</Sound>
 						<BlendContainer Name="AttackSwing" ID="{80CA8AD4-61E7-4A50-9FB2-7F420141685D}" ShortID="124797821">
+							<PropertyList>
+								<Property Name="Pitch" Type="int32">
+									<ModifierList>
+										<ModifierInfo>
+											<Modifier Name="" ID="{77D28CE0-12E3-4F02-9F40-3AAC9989D87D}"/>
+										</ModifierInfo>
+									</ModifierList>
+								</Property>
+							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{83CBD218-E0E1-43EE-9629-B9FB02393905}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7C587F03-5BC9-4AD5-8F79-07FF532F866D}"/>
+									<ObjectRef Name="SFX" ID="{4E6FBD19-E879-4582-9F30-0B432B4EA021}" WorkUnitID="{7C587F03-5BC9-4AD5-8F79-07FF532F866D}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -3496,7 +3634,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{83CBD218-E0E1-43EE-9629-B9FB02393905}"/>
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7C587F03-5BC9-4AD5-8F79-07FF532F866D}"/>
+											<ObjectRef Name="SFX" ID="{4E6FBD19-E879-4582-9F30-0B432B4EA021}" WorkUnitID="{7C587F03-5BC9-4AD5-8F79-07FF532F866D}"/>
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -3634,25 +3772,35 @@
 										</Sound>
 									</ChildrenList>
 								</RandomSequenceContainer>
-								<Sound Name="Swing" ID="{ADD44B02-0B2F-42C8-BABB-D343A7914D06}" ShortID="427494221">
+								<Sound Name="Empty attack" ID="{46C2945D-9038-4BEE-9DD9-120653213BCE}" ShortID="934032855">
 									<PropertyList>
+										<Property Name="InitialDelay" Type="Real64">
+											<ValueList>
+												<Value>0.1</Value>
+											</ValueList>
+										</Property>
 										<Property Name="MakeUpGain" Type="Real64">
 											<ValueList>
-												<Value>3</Value>
+												<Value>1</Value>
 											</ValueList>
 										</Property>
 										<Property Name="Pitch" Type="int32">
 											<ModifierList>
 												<ModifierInfo>
-													<Modifier Name="" ID="{067E95CC-FCD2-4802-8D43-38D2ACBB738F}">
+													<Modifier Name="" ID="{23000AA9-4614-4890-B8F7-7F14CD4AB46F}">
 														<PropertyList>
 															<Property Name="Enabled" Type="bool" Value="True"/>
-															<Property Name="Max" Type="Real64" Value="450"/>
-															<Property Name="Min" Type="Real64" Value="-175"/>
+															<Property Name="Max" Type="Real64" Value="350"/>
+															<Property Name="Min" Type="Real64" Value="-225"/>
 														</PropertyList>
 													</Modifier>
 												</ModifierInfo>
 											</ModifierList>
+										</Property>
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>-1</Value>
+											</ValueList>
 										</Property>
 									</PropertyList>
 									<ReferenceList>
@@ -3660,25 +3808,20 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{83CBD218-E0E1-43EE-9629-B9FB02393905}"/>
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7C587F03-5BC9-4AD5-8F79-07FF532F866D}"/>
+											<ObjectRef Name="SFX" ID="{4E6FBD19-E879-4582-9F30-0B432B4EA021}" WorkUnitID="{7C587F03-5BC9-4AD5-8F79-07FF532F866D}"/>
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
-										<AudioFileSource Name="Woosh-001" ID="{9AE444AD-6BF7-4BC3-B797-60481A3A0F3E}">
-											<PropertyList>
-												<Property Name="FadeOutDuration" Type="Real64" Value="0.75833"/>
-												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
-												<Property Name="TrimEnd" Type="Real64" Value="1.00622"/>
-											</PropertyList>
+										<AudioFileSource Name="Empty attack" ID="{F1C800D2-0787-4A7D-B56D-7235A259D995}">
 											<Language>SFX</Language>
-											<AudioFile>Woosh-001.wav</AudioFile>
+											<AudioFile>Empty attack.wav</AudioFile>
 											<MediaIDList>
-												<MediaID ID="1026740398"/>
+												<MediaID ID="699824022"/>
 											</MediaIDList>
 										</AudioFileSource>
 									</ChildrenList>
 									<ActiveSourceList>
-										<ActiveSource Name="Woosh-001" ID="{9AE444AD-6BF7-4BC3-B797-60481A3A0F3E}" Platform="Linked"/>
+										<ActiveSource Name="Empty attack" ID="{F1C800D2-0787-4A7D-B56D-7235A259D995}" Platform="Linked"/>
 									</ActiveSourceList>
 								</Sound>
 							</ChildrenList>
@@ -3724,7 +3867,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{83CBD218-E0E1-43EE-9629-B9FB02393905}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7C587F03-5BC9-4AD5-8F79-07FF532F866D}"/>
+									<ObjectRef Name="SFX" ID="{4E6FBD19-E879-4582-9F30-0B432B4EA021}" WorkUnitID="{7C587F03-5BC9-4AD5-8F79-07FF532F866D}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -3916,7 +4059,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{83CBD218-E0E1-43EE-9629-B9FB02393905}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7C587F03-5BC9-4AD5-8F79-07FF532F866D}"/>
+									<ObjectRef Name="SFX" ID="{4E6FBD19-E879-4582-9F30-0B432B4EA021}" WorkUnitID="{7C587F03-5BC9-4AD5-8F79-07FF532F866D}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -4036,7 +4179,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{83CBD218-E0E1-43EE-9629-B9FB02393905}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7C587F03-5BC9-4AD5-8F79-07FF532F866D}"/>
+									<ObjectRef Name="SFX" ID="{4E6FBD19-E879-4582-9F30-0B432B4EA021}" WorkUnitID="{7C587F03-5BC9-4AD5-8F79-07FF532F866D}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -4204,6 +4347,536 @@
 								</Sound>
 							</ChildrenList>
 						</RandomSequenceContainer>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="Enemies" ID="{5EA4E0AE-7942-4384-A29E-0D5439DC6827}" ShortID="255232282">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="8"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
+					<ChildrenList>
+						<RandomSequenceContainer Name="RatSteps" ID="{94BBE804-EC1A-4E05-B364-757B8613156C}" ShortID="278386259">
+							<PropertyList>
+								<Property Name="3DSpatialization" Type="int16" Value="1"/>
+								<Property Name="Pitch" Type="int32">
+									<ModifierList>
+										<ModifierInfo>
+											<Modifier Name="" ID="{55202B65-62E0-4AAD-9DB1-2F15AF4576DC}">
+												<PropertyList>
+													<Property Name="Enabled" Type="bool" Value="True"/>
+													<Property Name="Max" Type="Real64" Value="375"/>
+													<Property Name="Min" Type="Real64" Value="-125"/>
+												</PropertyList>
+											</Modifier>
+										</ModifierInfo>
+									</ModifierList>
+								</Property>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-4</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Attenuation">
+									<ObjectRef Name="EnemyAttenuation" ID="{A51AA9DC-CE1D-41F4-83A3-E88AC60E71A4}" WorkUnitID="{B1DCC4B2-1D5D-4379-8027-DE7D99B11518}"/>
+								</Reference>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{83CBD218-E0E1-43EE-9629-B9FB02393905}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="SFX" ID="{4E6FBD19-E879-4582-9F30-0B432B4EA021}" WorkUnitID="{7C587F03-5BC9-4AD5-8F79-07FF532F866D}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="ratSteps-004" ID="{F1831926-5C9F-46CB-9539-82F666B093BB}" ShortID="157429276">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{83CBD218-E0E1-43EE-9629-B9FB02393905}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7C587F03-5BC9-4AD5-8F79-07FF532F866D}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="untitled-041" ID="{C5FB5EAC-B571-4E06-8293-41A1CCCB78B4}">
+											<Language>SFX</Language>
+											<AudioFile>untitled-041.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="364237745"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="untitled-041" ID="{C5FB5EAC-B571-4E06-8293-41A1CCCB78B4}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="ratSteps-002" ID="{11D844EA-3425-47D6-AB5C-94D841923A41}" ShortID="710858701">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{83CBD218-E0E1-43EE-9629-B9FB02393905}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7C587F03-5BC9-4AD5-8F79-07FF532F866D}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="untitled-039" ID="{A0FC0E53-94C3-44AA-A267-E27765C5F2EF}">
+											<Language>SFX</Language>
+											<AudioFile>untitled-039.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="687278518"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="untitled-039" ID="{A0FC0E53-94C3-44AA-A267-E27765C5F2EF}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="ratSteps-001" ID="{C6A79913-1C79-41C3-8464-29C2C1A7AFCD}" ShortID="868051662">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{83CBD218-E0E1-43EE-9629-B9FB02393905}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7C587F03-5BC9-4AD5-8F79-07FF532F866D}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="untitled-038" ID="{F153736D-E309-4105-9FF6-661672B2B926}">
+											<Language>SFX</Language>
+											<AudioFile>untitled-038.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="1066853616"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="untitled-038" ID="{F153736D-E309-4105-9FF6-661672B2B926}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="ratSteps-003" ID="{6336A4A3-B917-4B1C-ACFD-F0E39C698798}" ShortID="185342433">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{83CBD218-E0E1-43EE-9629-B9FB02393905}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7C587F03-5BC9-4AD5-8F79-07FF532F866D}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="untitled-040" ID="{608CD285-4636-47E7-AD3C-E95E231DC30B}">
+											<Language>SFX</Language>
+											<AudioFile>untitled-040.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="133511917"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="untitled-040" ID="{608CD285-4636-47E7-AD3C-E95E231DC30B}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="ratSteps-005" ID="{E55649CA-E7C0-477C-95DB-4EAEAC343187}" ShortID="932365398">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{83CBD218-E0E1-43EE-9629-B9FB02393905}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7C587F03-5BC9-4AD5-8F79-07FF532F866D}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="untitled-042" ID="{F49F4756-4844-4782-9AEB-77662DBC9101}">
+											<Language>SFX</Language>
+											<AudioFile>untitled-042.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="139628217"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="untitled-042" ID="{F49F4756-4844-4782-9AEB-77662DBC9101}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="ratSteps-006" ID="{BD747058-E2D3-49C3-A779-06A881976004}" ShortID="347416360">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{83CBD218-E0E1-43EE-9629-B9FB02393905}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7C587F03-5BC9-4AD5-8F79-07FF532F866D}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="untitled-043" ID="{6D4E24EE-8D18-4481-A1AD-69D6AB59114D}">
+											<Language>SFX</Language>
+											<AudioFile>untitled-043.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="685661500"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="untitled-043" ID="{6D4E24EE-8D18-4481-A1AD-69D6AB59114D}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</RandomSequenceContainer>
+						<RandomSequenceContainer Name="HardSteps" ID="{BBC519E1-D824-48F4-B60B-E4EB234DA397}" ShortID="600526909">
+							<PropertyList>
+								<Property Name="3DSpatialization" Type="int16" Value="1"/>
+								<Property Name="Pitch" Type="int32">
+									<ModifierList>
+										<ModifierInfo>
+											<Modifier Name="" ID="{A6EF8B57-19FF-4222-8447-E4813D87E0E2}">
+												<PropertyList>
+													<Property Name="Enabled" Type="bool" Value="True"/>
+													<Property Name="Max" Type="Real64" Value="375"/>
+													<Property Name="Min" Type="Real64" Value="-200"/>
+												</PropertyList>
+											</Modifier>
+										</ModifierInfo>
+									</ModifierList>
+								</Property>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-4</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Attenuation">
+									<ObjectRef Name="EnemyAttenuation" ID="{A51AA9DC-CE1D-41F4-83A3-E88AC60E71A4}" WorkUnitID="{B1DCC4B2-1D5D-4379-8027-DE7D99B11518}"/>
+								</Reference>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{83CBD218-E0E1-43EE-9629-B9FB02393905}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="SFX" ID="{4E6FBD19-E879-4582-9F30-0B432B4EA021}" WorkUnitID="{7C587F03-5BC9-4AD5-8F79-07FF532F866D}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="HardScratchStep-003" ID="{60193AC0-EA2E-4EEA-B7EC-EE4167D68054}" ShortID="69533168">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{83CBD218-E0E1-43EE-9629-B9FB02393905}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7C587F03-5BC9-4AD5-8F79-07FF532F866D}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="untitled-046" ID="{DB372868-925A-4DFB-A3DC-E89BDF9C74E2}">
+											<Language>SFX</Language>
+											<AudioFile>untitled-046.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="880717134"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="untitled-046" ID="{DB372868-925A-4DFB-A3DC-E89BDF9C74E2}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="HardScratchStep-004" ID="{72D26732-54CF-4C1F-9359-2880FC92D782}" ShortID="12974059">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{83CBD218-E0E1-43EE-9629-B9FB02393905}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7C587F03-5BC9-4AD5-8F79-07FF532F866D}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="untitled-047" ID="{69AB707D-F768-4D30-BA58-DC73136ADBC6}">
+											<Language>SFX</Language>
+											<AudioFile>untitled-047.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="122515945"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="untitled-047" ID="{69AB707D-F768-4D30-BA58-DC73136ADBC6}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="HardScratchStep-005" ID="{89EEEB65-AED1-4471-84F6-13A9B6162C6F}" ShortID="872094654">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{83CBD218-E0E1-43EE-9629-B9FB02393905}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7C587F03-5BC9-4AD5-8F79-07FF532F866D}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="untitled-048" ID="{6036AE12-385C-472D-AF38-F251C27C92D9}">
+											<Language>SFX</Language>
+											<AudioFile>untitled-048.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="345918201"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="untitled-048" ID="{6036AE12-385C-472D-AF38-F251C27C92D9}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="HardScratchStep-006" ID="{5B996440-8E9B-40C0-853E-04D625C18E06}" ShortID="71542181">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{83CBD218-E0E1-43EE-9629-B9FB02393905}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7C587F03-5BC9-4AD5-8F79-07FF532F866D}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="untitled-049" ID="{2CFEB30D-B664-4D45-AFDD-4AE053745B2A}">
+											<Language>SFX</Language>
+											<AudioFile>untitled-049.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="715812818"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="untitled-049" ID="{2CFEB30D-B664-4D45-AFDD-4AE053745B2A}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="HardScratchStep-002" ID="{6E017B37-50AF-4A50-9858-CDED4AD52F85}" ShortID="641575143">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{83CBD218-E0E1-43EE-9629-B9FB02393905}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7C587F03-5BC9-4AD5-8F79-07FF532F866D}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="untitled-045" ID="{FBAA0110-9511-41AD-99F6-92FDA6949E78}">
+											<Language>SFX</Language>
+											<AudioFile>untitled-045.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="11611483"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="untitled-045" ID="{FBAA0110-9511-41AD-99F6-92FDA6949E78}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="HardScratchStep-001" ID="{E68DE782-2239-4163-B467-23FB817BC0EC}" ShortID="889540889">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{83CBD218-E0E1-43EE-9629-B9FB02393905}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7C587F03-5BC9-4AD5-8F79-07FF532F866D}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="untitled-044" ID="{6F987E64-7DFB-461D-BEB1-C89EBA0833C5}">
+											<Language>SFX</Language>
+											<AudioFile>untitled-044.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="922020441"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="untitled-044" ID="{6F987E64-7DFB-461D-BEB1-C89EBA0833C5}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="HardScratchStep-008" ID="{3CFB0D9B-34DB-42BA-81C4-9FAB4E144F12}" ShortID="1007817188">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{83CBD218-E0E1-43EE-9629-B9FB02393905}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7C587F03-5BC9-4AD5-8F79-07FF532F866D}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="untitled-051" ID="{EC4A833E-B979-4BCC-8E5C-6E445527DB16}">
+											<Language>SFX</Language>
+											<AudioFile>untitled-051.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="68710546"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="untitled-051" ID="{EC4A833E-B979-4BCC-8E5C-6E445527DB16}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="HardScratchStep-007" ID="{48CF01E3-0422-4935-8BB4-20458DE67111}" ShortID="163064884">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{83CBD218-E0E1-43EE-9629-B9FB02393905}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7C587F03-5BC9-4AD5-8F79-07FF532F866D}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="untitled-050" ID="{C0C32A23-4A71-4CFF-85CF-BBBF69BFF23C}">
+											<Language>SFX</Language>
+											<AudioFile>untitled-050.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="551951250"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="untitled-050" ID="{C0C32A23-4A71-4CFF-85CF-BBBF69BFF23C}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</RandomSequenceContainer>
+						<Sound Name="RatDeath" ID="{C75A3842-1100-40AC-AD5A-AF89345A203A}" ShortID="226133804">
+							<PropertyList>
+								<Property Name="Lowpass" Type="int16">
+									<ModifierList>
+										<ModifierInfo>
+											<Modifier Name="" ID="{243D4576-6E0D-42FD-A0A0-C6B6F6DC5460}">
+												<PropertyList>
+													<Property Name="Enabled" Type="bool" Value="True"/>
+													<Property Name="Max" Type="Real64" Value="33"/>
+												</PropertyList>
+											</Modifier>
+										</ModifierInfo>
+									</ModifierList>
+								</Property>
+								<Property Name="MakeUpGain" Type="Real64">
+									<ModifierList>
+										<ModifierInfo>
+											<Modifier Name="" ID="{A4541906-74E3-4907-BE65-44C6F5D45BED}">
+												<PropertyList>
+													<Property Name="Enabled" Type="bool" Value="True"/>
+													<Property Name="Max" Type="Real64" Value="7"/>
+													<Property Name="Min" Type="Real64" Value="-3"/>
+												</PropertyList>
+											</Modifier>
+										</ModifierInfo>
+									</ModifierList>
+								</Property>
+								<Property Name="Pitch" Type="int32">
+									<ModifierList>
+										<ModifierInfo>
+											<Modifier Name="" ID="{9D39EF21-C5D6-47CC-9606-E5F58623C345}">
+												<PropertyList>
+													<Property Name="Enabled" Type="bool" Value="True"/>
+													<Property Name="Min" Type="Real64" Value="-1575"/>
+												</PropertyList>
+											</Modifier>
+										</ModifierInfo>
+									</ModifierList>
+								</Property>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-3</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{83CBD218-E0E1-43EE-9629-B9FB02393905}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="SFX" ID="{4E6FBD19-E879-4582-9F30-0B432B4EA021}" WorkUnitID="{7C587F03-5BC9-4AD5-8F79-07FF532F866D}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Animals, Rodent, Squeak, Single 01 SND14860" ID="{42F22564-D4BD-4469-B44E-9B8148904225}">
+									<PropertyList>
+										<Property Name="TrimEnd" Type="Real64" Value="0.38807"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>Soundly Audio\Animals, Rodent, Squeak, Single 01 SND14860.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="751640098"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Animals, Rodent, Squeak, Single 01 SND14860" ID="{42F22564-D4BD-4469-B44E-9B8148904225}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="SpiderDeath" ID="{5DCB8C7A-EECC-46A2-BAEF-0FBCE52ADEC3}" ShortID="260593114">
+							<PropertyList>
+								<Property Name="3DSpatialization" Type="int16" Value="1"/>
+								<Property Name="Highpass" Type="int16">
+									<ModifierList>
+										<ModifierInfo>
+											<Modifier Name="" ID="{E24EADAD-9FA9-4DC7-95DF-4412E3193C94}">
+												<PropertyList>
+													<Property Name="Enabled" Type="bool" Value="True"/>
+													<Property Name="Max" Type="Real64" Value="43"/>
+												</PropertyList>
+											</Modifier>
+										</ModifierInfo>
+									</ModifierList>
+								</Property>
+								<Property Name="MakeUpGain" Type="Real64">
+									<ModifierList>
+										<ModifierInfo>
+											<Modifier Name="" ID="{E7AB30FF-110D-45B6-A948-8F6BF61FF02C}">
+												<PropertyList>
+													<Property Name="Enabled" Type="bool" Value="True"/>
+													<Property Name="Max" Type="Real64" Value="4"/>
+													<Property Name="Min" Type="Real64" Value="-3"/>
+												</PropertyList>
+											</Modifier>
+										</ModifierInfo>
+									</ModifierList>
+								</Property>
+								<Property Name="Pitch" Type="int32">
+									<ModifierList>
+										<ModifierInfo>
+											<Modifier Name="" ID="{FABA2999-55E6-4B0D-ADF9-54BEF187459E}">
+												<PropertyList>
+													<Property Name="Enabled" Type="bool" Value="True"/>
+													<Property Name="Min" Type="Real64" Value="-850"/>
+												</PropertyList>
+											</Modifier>
+										</ModifierInfo>
+									</ModifierList>
+								</Property>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-4</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Attenuation">
+									<ObjectRef Name="EnemyAttenuation" ID="{A51AA9DC-CE1D-41F4-83A3-E88AC60E71A4}" WorkUnitID="{B1DCC4B2-1D5D-4379-8027-DE7D99B11518}"/>
+								</Reference>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{83CBD218-E0E1-43EE-9629-B9FB02393905}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="SFX" ID="{4E6FBD19-E879-4582-9F30-0B432B4EA021}" WorkUnitID="{7C587F03-5BC9-4AD5-8F79-07FF532F866D}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Animals, Insect, Caterpillar, Bite, Eat Leaf 01 SND14709" ID="{C768753E-3429-4284-91B8-6B00468EC972}">
+									<PropertyList>
+										<Property Name="TrimEnd" Type="Real64" Value="0.60784"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>Soundly Audio\Animals, Insect, Caterpillar, Bite, Eat Leaf 01 SND14709.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="946203881"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Animals, Insect, Caterpillar, Bite, Eat Leaf 01 SND14709" ID="{C768753E-3429-4284-91B8-6B00468EC972}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
 					</ChildrenList>
 				</Folder>
 			</ChildrenList>

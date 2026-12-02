@@ -123,7 +123,6 @@ public class PlayerMovement : MonoBehaviour
                     AkUnitySoundEngine.PostEvent("Play_Falling", this.gameObject);
                     float pitch = (Mathf.Min(fallTimer2, 2)) * 3f;
                     AkUnitySoundEngine.SetRTPCValue("Falling", pitch, gameObject);
-                    Debug.Log(pitch);
                 }
             }
         }
@@ -203,7 +202,7 @@ public class PlayerMovement : MonoBehaviour
 
     void Jump()
     {
-        if ((!isGrounded && remaingAirJumps <mixam= 0) || IsGrab || isSticky) { return; }
+        if ((!isGrounded && remaingAirJumps <= 0) || IsGrab || isSticky) { return; }
         AkUnitySoundEngine.PostEvent("Stop_Falling", this.gameObject);
         AkUnitySoundEngine.SetRTPCValue("Falling", 0, this.gameObject);
         remaingAirJumps -= 1;

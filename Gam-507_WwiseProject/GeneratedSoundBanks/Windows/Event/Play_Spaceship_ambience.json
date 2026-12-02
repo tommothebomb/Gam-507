@@ -1,0 +1,46 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Windows",
+  "BasePlatform": "Windows",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "311975177",
+    "Type": "Event",
+    "GUID": "{60D3C672-4F50-4B28-8E85-FE23B08EA3C3}",
+    "Language": "SFX",
+    "Hash": "{8A153F1D-CB07-2D1B-8383-3FE3DAEFC9FF}",
+    "ObjectPath": "Play_Spaceship_ambience",
+    "ShortName": "Play_Spaceship_ambience",
+    "Path": "Event/Play_Spaceship_ambience.bnk",
+    "Media": [
+     {
+      "Id": "815830898",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "Spaceship ambience.wav",
+      "Path": "Media/815830898.wem",
+      "CachePath": "EB/{EBA204F5-5D51-BC61-D215-73B3B9CBEEB3}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "311975177",
+      "Name": "Play_Spaceship_ambience",
+      "ObjectPath": "\\Events\\Default Work Unit\\Roscislawa\\Ambient\\Play_Spaceship_ambience",
+      "GUID": "{60D3C672-4F50-4B28-8E85-FE23B08EA3C3}",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "815830898"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{9F07A69A-62E6-CDB1-F843-36A682CDA6C0}"
+ }
+}

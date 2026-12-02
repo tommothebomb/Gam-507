@@ -10,11 +10,35 @@
     "Type": "User",
     "GUID": "{46FC21D0-145C-4EFF-ADD9-C46AB5F68927}",
     "Language": "SFX",
-    "Hash": "{D7F48517-0EEB-4630-EBE3-28553BF93180}",
+    "Hash": "{D86681A1-FB73-C758-4F72-E79F9940990A}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Harrison\\Bedroom",
     "ShortName": "Bedroom",
     "Path": "Bedroom.bnk",
     "Media": [
+     {
+      "Id": "133511917",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "untitled-040.wav",
+      "CachePath": "94/{940D0941-201E-0CAC-BCA1-A092DDF4A853}.wem"
+     },
+     {
+      "Id": "139628217",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "untitled-042.wav",
+      "CachePath": "70/{709B4952-09C6-E8D7-7998-3F210BB819C3}.wem"
+     },
+     {
+      "Id": "364237745",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "untitled-041.wav",
+      "CachePath": "17/{173B13E8-CC29-349D-EB4A-5F869E287710}.wem"
+     },
      {
       "Id": "660747143",
       "Language": "SFX",
@@ -24,12 +48,60 @@
       "CachePath": "54/{54711797-8C64-2C6E-50C8-BA32BAB201BF}.wem"
      },
      {
+      "Id": "685661500",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "untitled-043.wav",
+      "CachePath": "9B/{9BD71DAF-9E6E-758E-87AB-177D9FD1492A}.wem"
+     },
+     {
+      "Id": "687278518",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "untitled-039.wav",
+      "CachePath": "45/{4508D293-8443-F8F3-E689-77D6A16957EF}.wem"
+     },
+     {
+      "Id": "751640098",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Soundly Audio\\Animals, Rodent, Squeak, Single 01 SND14860.wav",
+      "CachePath": "9E/{9E1B86BB-3EF2-3002-FC1F-52869624D22D}.wem"
+     },
+     {
       "Id": "825261531",
       "Language": "SFX",
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "music_levelstart.wav",
       "CachePath": "A6/{A6EFCA3F-AA2F-AAAF-6996-85D8A1019DCE}.wem"
+     },
+     {
+      "Id": "946203881",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Soundly Audio\\Animals, Insect, Caterpillar, Bite, Eat Leaf 01 SND14709.wav",
+      "CachePath": "CA/{CA898703-F7BC-1758-645F-631DA355D07E}.wem"
+     },
+     {
+      "Id": "1063182066",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Bedroom roomtone.wav",
+      "CachePath": "E5/{E56109C9-4513-533E-B59A-53B2B9FD01E7}.wem"
+     },
+     {
+      "Id": "1066853616",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "untitled-038.wav",
+      "CachePath": "81/{81D52BF6-B90E-F38B-53E0-03AE5052841D}.wem"
      }
     ],
     "Events": [
@@ -47,10 +119,81 @@
         "Id": "825261531"
        }
       ]
+     },
+     {
+      "Id": "2085430272",
+      "Name": "Play_Bedroom_roomtone",
+      "ObjectPath": "\\Events\\Default Work Unit\\Roscislawa\\Ambient\\Play_Bedroom_roomtone",
+      "GUID": "{0B01126C-DA51-4A1E-933B-57D939CE1CFB}",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "1063182066"
+       }
+      ]
+     },
+     {
+      "Id": "2933965675",
+      "Name": "Play_RatDeath",
+      "ObjectPath": "\\Events\\Default Work Unit\\Roscislawa\\SFX\\Enemies\\Play_RatDeath",
+      "GUID": "{04055CA1-6E32-4DCA-BE88-DADD882EB673}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.38807",
+      "DurationMax": "0.96385545",
+      "MediaRefs": [
+       {
+        "Id": "751640098"
+       }
+      ]
+     },
+     {
+      "Id": "2013900912",
+      "Name": "Play_RatSteps",
+      "ObjectPath": "\\Events\\Default Work Unit\\Roscislawa\\SFX\\Enemies\\Play_RatSteps",
+      "GUID": "{4F9BBB1C-9548-40A4-870C-E33DB7616EA8}",
+      "MaxAttenuation": "75",
+      "DurationType": "OneShot",
+      "DurationMin": "0.4026226",
+      "DurationMax": "0.53743666",
+      "MediaRefs": [
+       {
+        "Id": "133511917"
+       },
+       {
+        "Id": "139628217"
+       },
+       {
+        "Id": "364237745"
+       },
+       {
+        "Id": "685661500"
+       },
+       {
+        "Id": "687278518"
+       },
+       {
+        "Id": "1066853616"
+       }
+      ]
+     },
+     {
+      "Id": "1450764177",
+      "Name": "Play_SpiderDeath",
+      "ObjectPath": "\\Events\\Default Work Unit\\Roscislawa\\SFX\\Enemies\\Play_SpiderDeath",
+      "GUID": "{FDF192A6-EC48-4ABD-9357-7E88458EEF87}",
+      "MaxAttenuation": "75",
+      "DurationType": "OneShot",
+      "DurationMin": "0.60784",
+      "DurationMax": "0.99315923",
+      "MediaRefs": [
+       {
+        "Id": "946203881"
+       }
+      ]
      }
     ]
    }
   ],
-  "FileHash": "{AA3444E7-E832-AEF3-F97B-F82FDBC2168E}"
+  "FileHash": "{D2EBA3A4-C3DE-7683-5B08-D2110FFC4E22}"
  }
 }

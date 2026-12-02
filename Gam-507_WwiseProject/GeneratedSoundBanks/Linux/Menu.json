@@ -44,7 +44,7 @@
      {
       "Id": "2071284128",
       "Name": "ClickedEvent",
-      "ObjectPath": "\\Events\\Default Work Unit\\ClickedEvent",
+      "ObjectPath": "\\Events\\Default Work Unit\\Harrison\\ClickedEvent",
       "GUID": "{B158F7AE-75DC-403D-88B9-15886F847A4F}",
       "DurationType": "OneShot",
       "DurationMin": "5.9639583",
@@ -58,7 +58,7 @@
      {
       "Id": "693250459",
       "Name": "MenuMusicEvent",
-      "ObjectPath": "\\Events\\Default Work Unit\\MenuMusicEvent",
+      "ObjectPath": "\\Events\\Default Work Unit\\Harrison\\MenuMusicEvent",
       "GUID": "{2ED14023-0914-4111-AB60-0335E9296209}",
       "DurationType": "Infinite",
       "MediaRefs": [
@@ -73,6 +73,6 @@
     ]
    }
   ],
-  "FileHash": "{B4F3E612-694F-7B41-0037-E1EF9114628D}"
+  "FileHash": "{F43E0561-90CF-3105-549B-4C061DD63FB2}"
  }
 }

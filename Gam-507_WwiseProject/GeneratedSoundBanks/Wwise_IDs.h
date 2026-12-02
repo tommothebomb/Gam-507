@@ -21,6 +21,9 @@ namespace AK
         static const AkUniqueID PLAY_ATTACKCHARGE = 2772567846U;
         static const AkUniqueID PLAY_ATTACKCLINK = 2508207149U;
         static const AkUniqueID PLAY_ATTACKSWING = 3468848948U;
+        static const AkUniqueID PLAY_BEDROOM_ROOMTONE = 2085430272U;
+        static const AkUniqueID PLAY_BROOM = 3739031005U;
+        static const AkUniqueID PLAY_ENEMYHARDSTEPS = 3815410738U;
         static const AkUniqueID PLAY_FALLING = 913957623U;
         static const AkUniqueID PLAY_FRIDGE_CLOSE12 = 826038409U;
         static const AkUniqueID PLAY_FRIDGE_CLOSE14 = 826038415U;
@@ -28,6 +31,7 @@ namespace AK
         static const AkUniqueID PLAY_FRIDGE_OPEN13 = 2921916044U;
         static const AkUniqueID PLAY_HITENEMYSOUNDS = 2442501063U;
         static const AkUniqueID PLAY_JUMP = 3689126666U;
+        static const AkUniqueID PLAY_KITCHEN_ROOMTONE = 209112860U;
         static const AkUniqueID PLAY_KITCHENROOMTONE22 = 1295599627U;
         static const AkUniqueID PLAY_LAND = 4285282925U;
         static const AkUniqueID PLAY_MICROWAVEBING30 = 2361751234U;
@@ -35,6 +39,7 @@ namespace AK
         static const AkUniqueID PLAY_MICROWAVEHUM28 = 3314291739U;
         static const AkUniqueID PLAY_MICROWAVEOPEN26 = 1966100289U;
         static const AkUniqueID PLAY_MICROWAVESTARTHUM29 = 3057072508U;
+        static const AkUniqueID PLAY_OVENOPEN = 2159498096U;
         static const AkUniqueID PLAY_PLANT_SHAKE01 = 2661019975U;
         static const AkUniqueID PLAY_PLANT_SHAKE02 = 2661019972U;
         static const AkUniqueID PLAY_PLANT_SHAKE03 = 2661019973U;
@@ -45,6 +50,10 @@ namespace AK
         static const AkUniqueID PLAY_PLANT_SHAKE208 = 3916972312U;
         static const AkUniqueID PLAY_PLANT_SHAKE209 = 3916972313U;
         static const AkUniqueID PLAY_PLANT_SHAKE210 = 3933749891U;
+        static const AkUniqueID PLAY_RATDEATH = 2933965675U;
+        static const AkUniqueID PLAY_RATSTEPS = 2013900912U;
+        static const AkUniqueID PLAY_SPACESHIP_AMBIENCE = 311975177U;
+        static const AkUniqueID PLAY_SPIDERDEATH = 1450764177U;
         static const AkUniqueID PLAY_STEPS = 2600469463U;
         static const AkUniqueID PLAY_STOVEKNOB_BURN20 = 3528540685U;
         static const AkUniqueID PLAY_STOVEKNOB_BURN21 = 3528540684U;

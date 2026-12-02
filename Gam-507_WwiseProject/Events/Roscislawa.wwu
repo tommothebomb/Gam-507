@@ -338,6 +338,76 @@
 										</Action>
 									</ChildrenList>
 								</Event>
+								<Event Name="Play_OvenOpen" ID="{5658207F-B343-4637-81F2-9ECDEDA7B384}">
+									<ChildrenList>
+										<Action Name="" ID="{4DDDE898-CABC-4F9E-8D63-F9B3C7387FA9}" ShortID="899647186">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="OvenOpen" ID="{BC6AEC4D-FB50-47E2-87EF-95B34C702DD7}" WorkUnitID="{F748D5B2-011F-4010-84DA-3FF800CA2C7E}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Play_Broom" ID="{D8061362-2F99-4AC9-B2F0-CE5E45D3E3ED}">
+									<ChildrenList>
+										<Action Name="" ID="{C7BBB149-30DE-4F60-BFF4-054FE17AB2A1}" ShortID="704164134">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Broom" ID="{63C845A9-A76B-435C-927F-6911073ED7DC}" WorkUnitID="{F748D5B2-011F-4010-84DA-3FF800CA2C7E}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+							</ChildrenList>
+						</Folder>
+						<Folder Name="Enemies" ID="{655C37AA-8487-4868-A9B0-23FA1AD20CFA}" ShortID="264574199">
+							<ChildrenList>
+								<Event Name="Play_RatSteps" ID="{4F9BBB1C-9548-40A4-870C-E33DB7616EA8}">
+									<ChildrenList>
+										<Action Name="" ID="{02DB232E-7C13-4D0B-AC48-1E2D70E1950D}" ShortID="719992794">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="RatSteps" ID="{94BBE804-EC1A-4E05-B364-757B8613156C}" WorkUnitID="{F748D5B2-011F-4010-84DA-3FF800CA2C7E}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Play_EnemyHardSteps" ID="{83ECE4C5-8175-4BAD-9E3B-9A06452828C9}">
+									<ChildrenList>
+										<Action Name="" ID="{6B94720A-6703-4C94-BF7E-3C41C89B801B}" ShortID="449854839">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="HardSteps" ID="{BBC519E1-D824-48F4-B60B-E4EB234DA397}" WorkUnitID="{F748D5B2-011F-4010-84DA-3FF800CA2C7E}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Play_RatDeath" ID="{04055CA1-6E32-4DCA-BE88-DADD882EB673}">
+									<ChildrenList>
+										<Action Name="" ID="{C9CE564F-0FDE-424E-B47E-750EB7BF54CE}" ShortID="78207318">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="RatDeath" ID="{C75A3842-1100-40AC-AD5A-AF89345A203A}" WorkUnitID="{F748D5B2-011F-4010-84DA-3FF800CA2C7E}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Play_SpiderDeath" ID="{FDF192A6-EC48-4ABD-9357-7E88458EEF87}">
+									<ChildrenList>
+										<Action Name="" ID="{AFC251D2-D41A-45CF-B518-C42834301D42}" ShortID="35449107">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="SpiderDeath" ID="{5DCB8C7A-EECC-46A2-BAEF-0FBCE52ADEC3}" WorkUnitID="{F748D5B2-011F-4010-84DA-3FF800CA2C7E}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
 							</ChildrenList>
 						</Folder>
 					</ChildrenList>
@@ -359,6 +429,39 @@
 								</Event>
 							</ChildrenList>
 						</Folder>
+						<Event Name="Play_Kitchen_roomtone" ID="{F9AC4FF1-7D6D-4CEE-8BCB-60FF9ED43E0F}">
+							<ChildrenList>
+								<Action Name="" ID="{256DB8A7-1E11-420C-B8AD-12FB9A7B8D2E}" ShortID="688315007">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Kitchen roomtone" ID="{F84544B7-D625-4C7D-8CE1-EE3DB82D5D58}" WorkUnitID="{F748D5B2-011F-4010-84DA-3FF800CA2C7E}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_Spaceship_ambience" ID="{60D3C672-4F50-4B28-8E85-FE23B08EA3C3}">
+							<ChildrenList>
+								<Action Name="" ID="{35271A96-0195-4B6E-B04A-2525742367EB}" ShortID="8502135">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Spaceship ambience" ID="{B8690EE1-CFC7-422E-92F4-EBA659595066}" WorkUnitID="{F748D5B2-011F-4010-84DA-3FF800CA2C7E}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_Bedroom_roomtone" ID="{0B01126C-DA51-4A1E-933B-57D939CE1CFB}">
+							<ChildrenList>
+								<Action Name="" ID="{4A70F619-12C5-419E-97DC-F13A5E74ED65}" ShortID="732358223">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Bedroom roomtone" ID="{046F0F00-F9FD-4F14-8ADF-D3D01BF061A3}" WorkUnitID="{F748D5B2-011F-4010-84DA-3FF800CA2C7E}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
 					</ChildrenList>
 				</Folder>
 				<Folder Name="Player" ID="{9B91A4CF-AF7F-4EE9-9997-1C2E8E38B708}" ShortID="88684711">

@@ -1,7 +1,20 @@
 Event	ID	Name			Wwise Object Path	Notes
+	1450764177	Play_SpiderDeath			\Default Work Unit\Roscislawa\SFX\Enemies\Play_SpiderDeath	
+	2013900912	Play_RatSteps			\Default Work Unit\Roscislawa\SFX\Enemies\Play_RatSteps	
+	2085430272	Play_Bedroom_roomtone			\Default Work Unit\Roscislawa\Ambient\Play_Bedroom_roomtone	
+	2933965675	Play_RatDeath			\Default Work Unit\Roscislawa\SFX\Enemies\Play_RatDeath	
 	4185905132	BedroomMusicEvent			\Default Work Unit\Harrison\BedroomMusicEvent	
 
 In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
+	133511917	ratSteps-003	.cache\94\{940D0941-201E-0CAC-BCA1-A092DDF4A853}.wem		\Containers\Roscislawa\Enemies\RatSteps\ratSteps-003		88296
+	139628217	ratSteps-005	.cache\70\{709B4952-09C6-E8D7-7998-3F210BB819C3}.wem		\Containers\Roscislawa\Enemies\RatSteps\ratSteps-005		88296
+	364237745	ratSteps-004	.cache\17\{173B13E8-CC29-349D-EB4A-5F869E287710}.wem		\Containers\Roscislawa\Enemies\RatSteps\ratSteps-004		88296
 	660747143	music_level_2	.cache\54\{54711797-8C64-2C6E-50C8-BA32BAB201BF}.wem		\Containers\HarrisonHunt\Bedroom Music\Bedroom Music\music_level_2		25005144
+	685661500	ratSteps-006	.cache\9B\{9BD71DAF-9E6E-758E-87AB-177D9FD1492A}.wem		\Containers\Roscislawa\Enemies\RatSteps\ratSteps-006		88296
+	687278518	ratSteps-002	.cache\45\{4508D293-8443-F8F3-E689-77D6A16957EF}.wem		\Containers\Roscislawa\Enemies\RatSteps\ratSteps-002		88296
+	751640098	RatDeath	.cache\9E\{9E1B86BB-3EF2-3002-FC1F-52869624D22D}.wem		\Containers\Roscislawa\Enemies\RatDeath		74604
 	825261531	music_levelstart	.cache\A6\{A6EFCA3F-AA2F-AAAF-6996-85D8A1019DCE}.wem		\Containers\HarrisonHunt\Bedroom Music\Bedroom Stinger\music_levelstart		3627836
+	946203881	SpiderDeath	.cache\CA\{CA898703-F7BC-1758-645F-631DA355D07E}.wem		\Containers\Roscislawa\Enemies\SpiderDeath		116800
+	1063182066	Bedroom roomtone	.cache\E5\{E56109C9-4513-533E-B59A-53B2B9FD01E7}.wem		\Containers\Roscislawa\Sound FXs\Ambients\Bedroom roomtone		10584096
+	1066853616	ratSteps-001	.cache\81\{81D52BF6-B90E-F38B-53E0-03AE5052841D}.wem		\Containers\Roscislawa\Enemies\RatSteps\ratSteps-001		88296
 

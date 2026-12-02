@@ -10,11 +10,19 @@
     "Type": "User",
     "GUID": "{DFED22DB-9D72-4625-8B20-BFF28FE7B4C7}",
     "Language": "SFX",
-    "Hash": "{550E7DA1-3559-6AD7-CE63-D8917947165E}",
+    "Hash": "{F2AEAD40-A77F-54F2-6764-1A9660836586}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Roscislawa\\Kitchen",
     "ShortName": "Kitchen",
     "Path": "Kitchen.bnk",
     "Media": [
+     {
+      "Id": "11611483",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "untitled-045.wav",
+      "CachePath": "80/{8080BF0F-F0FC-36FB-C55F-E5D1D41E2C9E}.wem"
+     },
      {
       "Id": "56960220",
       "Language": "SFX",
@@ -22,6 +30,14 @@
       "Location": "Memory",
       "ShortName": "GameSounds-037.wav",
       "CachePath": "11/{111A896D-FBCD-4240-3DA2-B568698D8DBF}.wem"
+     },
+     {
+      "Id": "68710546",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "untitled-051.wav",
+      "CachePath": "D7/{D7F0FB53-7FA3-A79F-4987-792C91E81727}.wem"
      },
      {
       "Id": "75420453",
@@ -56,6 +72,14 @@
       "CachePath": "87/{87500982-1A90-B06E-7DCF-A7ACDEE0C2E7}.wem"
      },
      {
+      "Id": "122515945",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "untitled-047.wav",
+      "CachePath": "52/{52935C3F-12E0-981A-9B68-7706B3213FF6}.wem"
+     },
+     {
       "Id": "122699877",
       "Language": "SFX",
       "Streaming": "false",
@@ -70,6 +94,22 @@
       "Location": "Memory",
       "ShortName": "Hit-004.wav",
       "CachePath": "AC/{AC765FE8-E1F3-ACDD-03F7-F24772F34E17}.wem"
+     },
+     {
+      "Id": "133511917",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "untitled-040.wav",
+      "CachePath": "94/{940D0941-201E-0CAC-BCA1-A092DDF4A853}.wem"
+     },
+     {
+      "Id": "139628217",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "untitled-042.wav",
+      "CachePath": "70/{709B4952-09C6-E8D7-7998-3F210BB819C3}.wem"
      },
      {
       "Id": "139868115",
@@ -102,6 +142,14 @@
       "Location": "Memory",
       "ShortName": "Bare Step Stone Medium A.wav",
       "CachePath": "08/{08AC559D-C80F-18D0-D008-42C132C438BB}.wem"
+     },
+     {
+      "Id": "169825316",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "untitled-037.wav",
+      "CachePath": "F1/{F19E6B1A-292B-55DD-EC80-4E402234243C}.wem"
      },
      {
       "Id": "177179192",
@@ -200,12 +248,36 @@
       "CachePath": "30/{3070F75A-94F2-6A06-0278-B503386B8786}.wem"
      },
      {
+      "Id": "345918201",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "untitled-048.wav",
+      "CachePath": "A8/{A8F0048E-E2BD-18E7-4B6A-8D2A4B148325}.wem"
+     },
+     {
       "Id": "346867583",
       "Language": "SFX",
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "GameSounds-056.wav",
       "CachePath": "08/{081155EE-8959-A2E5-2FDB-320D87C9A714}.wem"
+     },
+     {
+      "Id": "358609925",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Kitchen roomtone.wav",
+      "CachePath": "A6/{A6F180DA-C463-2EA2-9450-BCBD52253BE3}.wem"
+     },
+     {
+      "Id": "364237745",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "untitled-041.wav",
+      "CachePath": "17/{173B13E8-CC29-349D-EB4A-5F869E287710}.wem"
      },
      {
       "Id": "372529494",
@@ -304,12 +376,28 @@
       "CachePath": "5A/{5AD69412-4D7C-B1E8-083D-637A2B3DF5F2}.wem"
      },
      {
+      "Id": "527736975",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "untitled-036.wav",
+      "CachePath": "41/{411F41B5-EE49-1C07-3AE6-FBF82BDF8E4B}.wem"
+     },
+     {
       "Id": "540328741",
       "Language": "SFX",
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "GameSounds-035.wav",
       "CachePath": "4B/{4BA9CA14-7051-B11A-C08B-DBDB4CB003F7}.wem"
+     },
+     {
+      "Id": "551951250",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "untitled-050.wav",
+      "CachePath": "7C/{7C974389-86EA-0B74-EC77-BCB5EC48FDC3}.wem"
      },
      {
       "Id": "553738245",
@@ -408,6 +496,22 @@
       "CachePath": "64/{6414F0A1-74FD-31C8-2097-8D9E19F72F78}.wem"
      },
      {
+      "Id": "685661500",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "untitled-043.wav",
+      "CachePath": "9B/{9BD71DAF-9E6E-758E-87AB-177D9FD1492A}.wem"
+     },
+     {
+      "Id": "687278518",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "untitled-039.wav",
+      "CachePath": "45/{4508D293-8443-F8F3-E689-77D6A16957EF}.wem"
+     },
+     {
       "Id": "691674499",
       "Language": "SFX",
       "Streaming": "false",
@@ -416,12 +520,36 @@
       "CachePath": "06/{06AA73B4-2A94-2713-C1AA-C6846DCE4CC5}.wem"
      },
      {
+      "Id": "699824022",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Empty attack.wav",
+      "CachePath": "B5/{B5C8FC72-A9A4-CBBD-5EB6-CEF3BEAB467E}.wem"
+     },
+     {
       "Id": "702891835",
       "Language": "SFX",
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "GameSounds-042.wav",
       "CachePath": "0F/{0FCB73D1-2566-2443-7C0B-02767586ECCA}.wem"
+     },
+     {
+      "Id": "715812818",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "untitled-049.wav",
+      "CachePath": "19/{19C069E8-28AB-C297-8041-A1499EF2497B}.wem"
+     },
+     {
+      "Id": "751640098",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Soundly Audio\\Animals, Rodent, Squeak, Single 01 SND14860.wav",
+      "CachePath": "9E/{9E1B86BB-3EF2-3002-FC1F-52869624D22D}.wem"
      },
      {
       "Id": "779145042",
@@ -480,6 +608,14 @@
       "CachePath": "28/{28C2E838-E877-9581-C571-0EB94154FBCA}.wem"
      },
      {
+      "Id": "880717134",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "untitled-046.wav",
+      "CachePath": "54/{54208A4C-F489-AB64-CF69-C441BCF31058}.wem"
+     },
+     {
       "Id": "884515715",
       "Language": "SFX",
       "Streaming": "false",
@@ -502,6 +638,22 @@
       "Location": "Memory",
       "ShortName": "PlantsEdit-002.wav",
       "CachePath": "34/{34F4E2C6-CD6B-85EB-9C48-5F917699056C}.wem"
+     },
+     {
+      "Id": "922020441",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "untitled-044.wav",
+      "CachePath": "4B/{4B06DA19-E673-1BC6-EF77-749D2B9519C4}.wem"
+     },
+     {
+      "Id": "946203881",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Soundly Audio\\Animals, Insect, Caterpillar, Bite, Eat Leaf 01 SND14709.wav",
+      "CachePath": "CA/{CA898703-F7BC-1758-645F-631DA355D07E}.wem"
      },
      {
       "Id": "963671071",
@@ -536,14 +688,6 @@
       "CachePath": "6A/{6A6B494B-BDDA-E24F-48FC-F3D28EB50AE5}.wem"
      },
      {
-      "Id": "1026740398",
-      "Language": "SFX",
-      "Streaming": "false",
-      "Location": "Memory",
-      "ShortName": "Woosh-001.wav",
-      "CachePath": "4B/{4B9233B6-207A-3C6F-A1BE-461A2B4085D1}.wem"
-     },
-     {
       "Id": "1053435619",
       "Language": "SFX",
       "Streaming": "false",
@@ -574,13 +718,21 @@
       "Location": "Memory",
       "ShortName": "RachetMove-003.wav",
       "CachePath": "F6/{F672C093-19F7-68A6-AA42-0095E1D22295}.wem"
+     },
+     {
+      "Id": "1066853616",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "untitled-038.wav",
+      "CachePath": "81/{81D52BF6-B90E-F38B-53E0-03AE5052841D}.wem"
      }
     ],
     "Events": [
      {
       "Id": "1464598444",
       "Name": "ItemGET",
-      "ObjectPath": "\\Events\\Default Work Unit\\ItemGET",
+      "ObjectPath": "\\Events\\Default Work Unit\\Harrison\\ItemGET",
       "GUID": "{4E5E7879-BA1B-433A-8177-EDBAB38611D7}",
       "DurationType": "OneShot",
       "DurationMin": "2.69909",
@@ -594,7 +746,7 @@
      {
       "Id": "4150470712",
       "Name": "KitchenMusicEvent",
-      "ObjectPath": "\\Events\\Default Work Unit\\KitchenMusicEvent",
+      "ObjectPath": "\\Events\\Default Work Unit\\Harrison\\KitchenMusicEvent",
       "GUID": "{981AB9D6-ADBA-40F4-A113-534B87219D75}",
       "DurationType": "Infinite",
       "MediaRefs": [
@@ -664,8 +816,8 @@
       "ObjectPath": "\\Events\\Default Work Unit\\Roscislawa\\Player\\Attacks\\Play_AttackSwing",
       "GUID": "{76A88760-16BC-4A68-94B4-0B3189637684}",
       "DurationType": "OneShot",
-      "DurationMin": "0.7759017",
-      "DurationMax": "1.1132512",
+      "DurationMin": "0.5084789",
+      "DurationMax": "0.6693943",
       "MediaRefs": [
        {
         "Id": "89397176"
@@ -677,16 +829,66 @@
         "Id": "202898901"
        },
        {
+        "Id": "699824022"
+       },
+       {
         "Id": "791180260"
        },
        {
         "Id": "851349571"
        },
        {
-        "Id": "1026740398"
+        "Id": "1060463817"
+       }
+      ]
+     },
+     {
+      "Id": "3739031005",
+      "Name": "Play_Broom",
+      "ObjectPath": "\\Events\\Default Work Unit\\Roscislawa\\SFX\\Kitchen\\Play_Broom",
+      "GUID": "{D8061362-2F99-4AC9-B2F0-CE5E45D3E3ED}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.37548754",
+      "DurationMax": "0.37548754",
+      "MediaRefs": [
+       {
+        "Id": "169825316"
+       }
+      ]
+     },
+     {
+      "Id": "3815410738",
+      "Name": "Play_EnemyHardSteps",
+      "ObjectPath": "\\Events\\Default Work Unit\\Roscislawa\\SFX\\Enemies\\Play_EnemyHardSteps",
+      "GUID": "{83ECE4C5-8175-4BAD-9E3B-9A06452828C9}",
+      "MaxAttenuation": "75",
+      "DurationType": "OneShot",
+      "DurationMin": "0.12978873",
+      "DurationMax": "0.20886448",
+      "MediaRefs": [
+       {
+        "Id": "11611483"
        },
        {
-        "Id": "1060463817"
+        "Id": "68710546"
+       },
+       {
+        "Id": "122515945"
+       },
+       {
+        "Id": "345918201"
+       },
+       {
+        "Id": "551951250"
+       },
+       {
+        "Id": "715812818"
+       },
+       {
+        "Id": "880717134"
+       },
+       {
+        "Id": "922020441"
        }
       ]
      },
@@ -820,6 +1022,18 @@
        },
        {
         "Id": "1060463817"
+       }
+      ]
+     },
+     {
+      "Id": "209112860",
+      "Name": "Play_Kitchen_roomtone",
+      "ObjectPath": "\\Events\\Default Work Unit\\Roscislawa\\Ambient\\Play_Kitchen_roomtone",
+      "GUID": "{F9AC4FF1-7D6D-4CEE-8BCB-60FF9ED43E0F}",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "358609925"
        }
       ]
      },
@@ -1002,6 +1216,20 @@
       ]
      },
      {
+      "Id": "2159498096",
+      "Name": "Play_OvenOpen",
+      "ObjectPath": "\\Events\\Default Work Unit\\Roscislawa\\SFX\\Kitchen\\Play_OvenOpen",
+      "GUID": "{5658207F-B343-4637-81F2-9ECDEDA7B384}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.038",
+      "DurationMax": "1.038",
+      "MediaRefs": [
+       {
+        "Id": "527736975"
+       }
+      ]
+     },
+     {
       "Id": "2661019975",
       "Name": "Play_Plant_shake01",
       "ObjectPath": "\\Events\\Default Work Unit\\Roscislawa\\SFX\\Kitchen\\Plant\\Play_Plant_shake01",
@@ -1148,6 +1376,65 @@
       "MediaRefs": [
        {
         "Id": "445707285"
+       }
+      ]
+     },
+     {
+      "Id": "2933965675",
+      "Name": "Play_RatDeath",
+      "ObjectPath": "\\Events\\Default Work Unit\\Roscislawa\\SFX\\Enemies\\Play_RatDeath",
+      "GUID": "{04055CA1-6E32-4DCA-BE88-DADD882EB673}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.38807",
+      "DurationMax": "0.96385545",
+      "MediaRefs": [
+       {
+        "Id": "751640098"
+       }
+      ]
+     },
+     {
+      "Id": "2013900912",
+      "Name": "Play_RatSteps",
+      "ObjectPath": "\\Events\\Default Work Unit\\Roscislawa\\SFX\\Enemies\\Play_RatSteps",
+      "GUID": "{4F9BBB1C-9548-40A4-870C-E33DB7616EA8}",
+      "MaxAttenuation": "75",
+      "DurationType": "OneShot",
+      "DurationMin": "0.4026226",
+      "DurationMax": "0.53743666",
+      "MediaRefs": [
+       {
+        "Id": "133511917"
+       },
+       {
+        "Id": "139628217"
+       },
+       {
+        "Id": "364237745"
+       },
+       {
+        "Id": "685661500"
+       },
+       {
+        "Id": "687278518"
+       },
+       {
+        "Id": "1066853616"
+       }
+      ]
+     },
+     {
+      "Id": "1450764177",
+      "Name": "Play_SpiderDeath",
+      "ObjectPath": "\\Events\\Default Work Unit\\Roscislawa\\SFX\\Enemies\\Play_SpiderDeath",
+      "GUID": "{FDF192A6-EC48-4ABD-9357-7E88458EEF87}",
+      "MaxAttenuation": "75",
+      "DurationType": "OneShot",
+      "DurationMin": "0.60784",
+      "DurationMax": "0.99315923",
+      "MediaRefs": [
+       {
+        "Id": "946203881"
        }
       ]
      },
@@ -1468,6 +1755,6 @@
     ]
    }
   ],
-  "FileHash": "{66E6FD6C-2245-67B4-F2CC-11F7D16C4CEF}"
+  "FileHash": "{65423E61-F89E-13DC-BA60-FFCE334D7095}"
  }
 }

@@ -16,6 +16,7 @@ public class ObjectActivator : MonoBehaviour
 
     [Header("Audio Settings")]
     public string eventID;
+    public string[] eventID2;
     bool playedEvent = false;
 
     public enum parameterType
@@ -54,8 +55,42 @@ public class ObjectActivator : MonoBehaviour
                 " please fix your heirarchy, even just three checks is too much.");
         }
     }
+
+    public void SelfAnimate() //DO NOT USE FOR FUNCTIONS IN SCRIPTS. THIS IS ONLY FOR ANIMATIONS.
+    {
+        if (eventID != string.Empty || eventID != null)
+        AkUnitySoundEngine.PostEvent(eventID, gameObject);
+        switch (paramType)
+        {
+            case parameterType._trigger:
+                anim.SetTrigger(parameter);
+                ActivateOther();
+                break;
+            case parameterType._bool:
+                anim.SetBool(parameter, boolSet);
+                ActivateOther();
+                break;
+            case parameterType._float:
+                anim.SetFloat(parameter, floatSet);
+                ActivateOther();
+                break;
+            case parameterType._int:
+                anim.SetInteger(parameter, intSet);
+                ActivateOther();
+                break;
+            case parameterType._null:
+                return;
+        }
+    }
+
+    public void PlayAltSound(int num)
+    {
+        AkUnitySoundEngine.PostEvent(eventID2[num], gameObject);
+    }
     public void Activate()
     {
+        if (ignoreActivation)
+        return;
         if (eventID != string.Empty || eventID != null)
         AkUnitySoundEngine.PostEvent(eventID, gameObject);
         switch (paramType)
