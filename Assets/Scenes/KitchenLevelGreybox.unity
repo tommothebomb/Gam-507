@@ -39259,10 +39259,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 24ec26ce9611aad408e244d9b236f3d5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CheckEnoughScrap
-  stats: {fileID: 0}
-  numScrapInLevel: 0
-  tooltipObj: {fileID: 0}
-  tooltipText: {fileID: 0}
+  stats: {fileID: 11400000, guid: 1cdac206798e2324b823af0fe450c910, type: 2}
+  numScrapInLevel: 8
+  tooltipObj: {fileID: 574441106}
+  tooltipText: {fileID: 612365532}
 --- !u!1 &8359018209583498496
 GameObject:
   m_ObjectHideFlags: 0
