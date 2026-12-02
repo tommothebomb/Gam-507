@@ -3866,9 +3866,14 @@ MonoBehaviour:
 
     MOUSE - LOOK
 
-    SPACEBAR - JUMP
+    SCROLL - ZOOM CAMERA
+
+    SPACEBAR
+    - JUMP
 
     LEFT CLICK - ATTACK
+
+    E - INTERACT / PULL doors
 
 '
   m_isRightToLeft: 0
