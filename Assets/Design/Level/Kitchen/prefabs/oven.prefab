@@ -12,7 +12,9 @@ GameObject:
   - component: {fileID: 1519025121564940798}
   - component: {fileID: 551144550893352346}
   - component: {fileID: 2408854772955833538}
-  m_Layer: 0
+  - component: {fileID: 4235028874100443316}
+  - component: {fileID: 5807392599636932139}
+  m_Layer: 3
   m_Name: ovendoorhandle
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -28,7 +30,7 @@ Transform:
   m_GameObject: {fileID: 785923900298525025}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: 0.7071068, w: 0.7071068}
-  m_LocalPosition: {x: 0.023073196, y: 6.265766, z: 0.342247}
+  m_LocalPosition: {x: 0.023073196, y: 6.265766, z: 0.46}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -110,9 +112,43 @@ MeshCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 5
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: -2435640865473980208, guid: b931f69ad03ff0a41be1d1a29a20a9e0, type: 3}
+--- !u!65 &4235028874100443316
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 785923900298525025}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.37190583, y: 5.000001, z: 0.6811248}
+  m_Center: {x: 0.085954115, y: -0.00000019868214, z: 0.10022268}
+--- !u!114 &5807392599636932139
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 785923900298525025}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ba0ad15fa8da5645991ef9ddef73344, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OvenOpenAnim
+  anim: {fileID: 6423807706772140535}
 --- !u!1 &2151150780306629650
 GameObject:
   m_ObjectHideFlags: 0
@@ -124,8 +160,7 @@ GameObject:
   - component: {fileID: 6859337076312862857}
   - component: {fileID: 5385838621397524801}
   - component: {fileID: 39140236140997238}
-  - component: {fileID: 3241026616555326675}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: ovencontrolpanel
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -204,28 +239,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &3241026616555326675
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2151150780306629650}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 6132396689302179637, guid: b931f69ad03ff0a41be1d1a29a20a9e0, type: 3}
 --- !u!1 &3393635829092521450
 GameObject:
   m_ObjectHideFlags: 0
@@ -238,7 +251,8 @@ GameObject:
   - component: {fileID: 3253339140295674045}
   - component: {fileID: 6549282041830923890}
   - component: {fileID: 7499520078381124204}
-  m_Layer: 0
+  - component: {fileID: 3901109073038757687}
+  m_Layer: 3
   m_Name: oven_shelf1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -336,9 +350,29 @@ MeshCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 5
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: -4758072014360640510, guid: b931f69ad03ff0a41be1d1a29a20a9e0, type: 3}
+--- !u!114 &3901109073038757687
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3393635829092521450}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e3fdca004f2d45fe8abbed571a8abd5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.AI.Navigation::Unity.AI.Navigation.NavMeshModifier
+  m_SerializedVersion: 0
+  m_OverrideArea: 0
+  m_Area: 0
+  m_OverrideGenerateLinks: 0
+  m_GenerateLinks: 0
+  m_IgnoreFromBuild: 1
+  m_ApplyToChildren: 1
+  m_AffectedAgents: ffffffff
 --- !u!1 &4956337382853346132
 GameObject:
   m_ObjectHideFlags: 0
@@ -350,8 +384,7 @@ GameObject:
   - component: {fileID: 5939895007257160472}
   - component: {fileID: 4753098127876928217}
   - component: {fileID: 5844790452036831714}
-  - component: {fileID: 4598625435038954620}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: ovendoorglass
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -430,28 +463,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &4598625435038954620
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4956337382853346132}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 1020831276218174088, guid: b931f69ad03ff0a41be1d1a29a20a9e0, type: 3}
 --- !u!1 &5463433785815506524
 GameObject:
   m_ObjectHideFlags: 0
@@ -464,7 +475,8 @@ GameObject:
   - component: {fileID: 6755760100205963678}
   - component: {fileID: 4472973654276074427}
   - component: {fileID: 7600575729438452674}
-  m_Layer: 0
+  - component: {fileID: 8739869017210245775}
+  m_Layer: 3
   m_Name: oven_shelf
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -562,9 +574,29 @@ MeshCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 5
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: -8981417854723846628, guid: b931f69ad03ff0a41be1d1a29a20a9e0, type: 3}
+--- !u!114 &8739869017210245775
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5463433785815506524}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e3fdca004f2d45fe8abbed571a8abd5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.AI.Navigation::Unity.AI.Navigation.NavMeshModifier
+  m_SerializedVersion: 0
+  m_OverrideArea: 0
+  m_Area: 0
+  m_OverrideGenerateLinks: 0
+  m_GenerateLinks: 0
+  m_IgnoreFromBuild: 1
+  m_ApplyToChildren: 1
+  m_AffectedAgents: ffffffff
 --- !u!1 &6476910734705743710
 GameObject:
   m_ObjectHideFlags: 0
@@ -577,7 +609,8 @@ GameObject:
   - component: {fileID: 7305837921808089396}
   - component: {fileID: 5960933340262949085}
   - component: {fileID: 6848062584977690067}
-  m_Layer: 0
+  - component: {fileID: 6621082516283209902}
+  m_Layer: 3
   m_Name: oven_shelf2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -675,9 +708,29 @@ MeshCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 5
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: -8843716456770562273, guid: b931f69ad03ff0a41be1d1a29a20a9e0, type: 3}
+--- !u!114 &6621082516283209902
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6476910734705743710}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e3fdca004f2d45fe8abbed571a8abd5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.AI.Navigation::Unity.AI.Navigation.NavMeshModifier
+  m_SerializedVersion: 0
+  m_OverrideArea: 0
+  m_Area: 0
+  m_OverrideGenerateLinks: 0
+  m_GenerateLinks: 0
+  m_IgnoreFromBuild: 1
+  m_ApplyToChildren: 1
+  m_AffectedAgents: ffffffff
 --- !u!1 &7205636764287969414
 GameObject:
   m_ObjectHideFlags: 0
@@ -690,7 +743,7 @@ GameObject:
   - component: {fileID: 3552858642227257771}
   - component: {fileID: 7102757271073310438}
   - component: {fileID: 1207069507012896372}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: hob
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -788,7 +841,7 @@ MeshCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 5
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: 2474750871899178080, guid: b931f69ad03ff0a41be1d1a29a20a9e0, type: 3}
 --- !u!1 &7467027428692484350
@@ -803,7 +856,7 @@ GameObject:
   - component: {fileID: 6434690168917020890}
   - component: {fileID: 7775260069139947861}
   - component: {fileID: 4900975216206663732}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: ovendoor1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -901,7 +954,7 @@ MeshCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 5
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: 7625682970503957640, guid: b931f69ad03ff0a41be1d1a29a20a9e0, type: 3}
 --- !u!1 &7491868635512766265
@@ -916,7 +969,7 @@ GameObject:
   - component: {fileID: 5706705934441458983}
   - component: {fileID: 4279278369254363172}
   - component: {fileID: 2290263276773314177}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: oven
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1026,7 +1079,9 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 812792162696729155}
-  m_Layer: 0
+  - component: {fileID: 6423807706772140535}
+  - component: {fileID: 6792868071302105003}
+  m_Layer: 3
   m_Name: door pivot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1051,6 +1106,49 @@ Transform:
   - {fileID: 2777830262027569101}
   m_Father: {fileID: 5124510719642975441}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!95 &6423807706772140535
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7660927915528301197}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: dbbddc28a22ab144ebc9dfc60ed0a003, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &6792868071302105003
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7660927915528301197}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7a1834aa25d597f4682a8bd72193fb68, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ObjectActivator
+  ignoreActivation: 0
+  activatableObject: {fileID: 0}
+  parameter: 
+  paramType: 0
+  boolSet: 1
+  intSet: 0
+  floatSet: 0
+  eventID: Play_OvenOpen
+  eventID2: []
 --- !u!1 &8231098359166417542
 GameObject:
   m_ObjectHideFlags: 0
@@ -1060,7 +1158,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5124510719642975441}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: oven
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1101,7 +1199,7 @@ GameObject:
   - component: {fileID: 349031906763662477}
   - component: {fileID: 946682018734057380}
   - component: {fileID: 391013175753145541}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: OvenClockTextMP
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1239,7 +1337,7 @@ GameObject:
   - component: {fileID: 8810640424714370069}
   - component: {fileID: 6101978873988949992}
   - component: {fileID: 2083033189802710906}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: OvenClockCanvas
   m_TagString: Untagged
   m_Icon: {fileID: 0}
