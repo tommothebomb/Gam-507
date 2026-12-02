@@ -9,13 +9,14 @@ public class PlayerUI : MonoBehaviour
     [SerializeField] TMP_Text scrapCounter;
     [SerializeField] Slider healthSlider;
     [SerializeField] Image healthColour;
+    [SerializeField] int numScrapInLevel;
 
 
     // probably not the most efficient way to do this but I dont have time to work out how events work
     private void Update()
     {
         healthSlider.value = stats.currentHealth / stats.maxHealth;
-        scrapCounter.text = "Scrap: " + stats.currentScrap;
+        scrapCounter.text = "Scrap: " + stats.currentScrap + " / " + numScrapInLevel;
 
         // change colour of health bar
         if (healthSlider.value <= 0.25f) healthColour.color = Color.red;

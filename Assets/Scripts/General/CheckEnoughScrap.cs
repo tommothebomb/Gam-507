@@ -1,11 +1,11 @@
 using UnityEngine.SceneManagement;
 using UnityEngine;
-using TMPro;
+using UnityEngine.InputSystem;
 
 // Libby/Jordan Script \\
 public class CheckEnoughScrap : MonoBehaviour
 {
-    [SerializeField] PlayerStats stats;
+    /*[SerializeField] PlayerStats stats;
     [SerializeField] int numScrapInLevel;
     [SerializeField] GameObject tooltipObj;
     [SerializeField] TMP_Text tooltipText;
@@ -37,5 +37,52 @@ public class CheckEnoughScrap : MonoBehaviour
     private void OnTriggerExit(Collider other)
     {
         tooltipObj.SetActive(false);
+    }*/
+
+    bool canProgress = false;
+    [SerializeField] PlayerStats stats;
+    [SerializeField] int scrapCountInLevel;
+    [SerializeField] GameObject ventCanvas;
+
+    void Start()
+    {
+        ventCanvas.SetActive(false);
     }
+
+    void Update()
+    {
+        if (stats.currentScrap == scrapCountInLevel)
+        {
+            canProgress = true;
+        }
+    }
+
+    void OnTriggerEnter(Collider other)
+    {   
+        if (other.CompareTag("Player") && canProgress)
+        {
+            ventCanvas.SetActive(true);
+            Debug.Log("Canvas On");
+        }
+    }
+
+    void OnTriggerStay(Collider other)
+    {
+        if (other.CompareTag("Player"))
+        {
+            if (Keyboard.current.fKey.wasPressedThisFrame && canProgress)
+            {
+                SceneManager.LoadScene(2);
+            }
+        }
+    }
+
+    void OnTriggerExit(Collider other)
+    {
+        if (other.CompareTag("Player"))
+        {
+            ventCanvas.SetActive(false);
+        }
+    }
+
 }
