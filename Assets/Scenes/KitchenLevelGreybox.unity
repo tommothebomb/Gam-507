@@ -5031,8 +5031,9 @@ MonoBehaviour:
   boolSet: 1
   intSet: 0
   floatSet: 0
-  eventID: Play_Broom
-  eventID2: []
+  eventID: 
+  eventID2:
+  - Play_Broom
 --- !u!95 &375676628
 Animator:
   serializedVersion: 7

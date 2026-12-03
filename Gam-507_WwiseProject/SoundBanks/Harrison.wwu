@@ -6,10 +6,26 @@
 				<SoundBank Name="Bedroom" ID="{46FC21D0-145C-4EFF-ADD9-C46AB5F68927}">
 					<ObjectInclusionList>
 						<ObjectRef Name="BedroomMusicEvent" ID="{7B2225CB-9C49-403F-8C90-D18840082163}" WorkUnitID="{0653EA8E-19B9-4395-B257-AEFA6826B14B}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_LouseRoll" ID="{5C8A893E-49DF-404B-B8BF-2A2CAC2C6018}" WorkUnitID="{74F1AC57-4414-4F41-8AC6-ECA2262979AA}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_Battery_placed" ID="{C2C29EB1-665E-4058-8864-7EDA605E9F68}" WorkUnitID="{74F1AC57-4414-4F41-8AC6-ECA2262979AA}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="Play_RatSteps" ID="{4F9BBB1C-9548-40A4-870C-E33DB7616EA8}" WorkUnitID="{74F1AC57-4414-4F41-8AC6-ECA2262979AA}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_Steps" ID="{561C9F62-741F-4107-92E4-09B0109C00CA}" WorkUnitID="{74F1AC57-4414-4F41-8AC6-ECA2262979AA}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Stop_Falling" ID="{35502DB3-DA60-428C-BBBB-EC8E6581F7C7}" WorkUnitID="{74F1AC57-4414-4F41-8AC6-ECA2262979AA}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="ItemGET" ID="{4E5E7879-BA1B-433A-8177-EDBAB38611D7}" WorkUnitID="{0653EA8E-19B9-4395-B257-AEFA6826B14B}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_AttackCharge" ID="{A9CE3B38-CCB3-465C-ACF0-11A90CAE7EAB}" WorkUnitID="{74F1AC57-4414-4F41-8AC6-ECA2262979AA}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_AttackClink" ID="{CE3670FE-3DDF-4751-BAAB-E47035DB175D}" WorkUnitID="{74F1AC57-4414-4F41-8AC6-ECA2262979AA}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_Fan" ID="{0003FF2C-7EC6-4854-8817-6BA313E059C2}" WorkUnitID="{74F1AC57-4414-4F41-8AC6-ECA2262979AA}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="Play_Bedroom_roomtone" ID="{0B01126C-DA51-4A1E-933B-57D939CE1CFB}" WorkUnitID="{74F1AC57-4414-4F41-8AC6-ECA2262979AA}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_AttackSwing" ID="{76A88760-16BC-4A68-94B4-0B3189637684}" WorkUnitID="{74F1AC57-4414-4F41-8AC6-ECA2262979AA}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="Play_SpiderDeath" ID="{FDF192A6-EC48-4ABD-9357-7E88458EEF87}" WorkUnitID="{74F1AC57-4414-4F41-8AC6-ECA2262979AA}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_EnemyHardSteps" ID="{83ECE4C5-8175-4BAD-9E3B-9A06452828C9}" WorkUnitID="{74F1AC57-4414-4F41-8AC6-ECA2262979AA}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_BatteryCollect" ID="{A677F371-DB51-4BC7-BDE1-A2814DE63791}" WorkUnitID="{74F1AC57-4414-4F41-8AC6-ECA2262979AA}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Stop_LouseRoll" ID="{4BD76715-4E3B-4C34-97DE-E2F076D31C5F}" WorkUnitID="{74F1AC57-4414-4F41-8AC6-ECA2262979AA}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_HitEnemySounds" ID="{92418680-260A-4DC7-9469-8E956408222A}" WorkUnitID="{74F1AC57-4414-4F41-8AC6-ECA2262979AA}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="Play_RatDeath" ID="{04055CA1-6E32-4DCA-BE88-DADD882EB673}" WorkUnitID="{74F1AC57-4414-4F41-8AC6-ECA2262979AA}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_Falling" ID="{37A3D78C-8CE0-4DD1-BF70-5AA42808681C}" WorkUnitID="{74F1AC57-4414-4F41-8AC6-ECA2262979AA}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_Land" ID="{520A585D-0885-4E66-AA84-E7974230554D}" WorkUnitID="{74F1AC57-4414-4F41-8AC6-ECA2262979AA}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_Jump" ID="{87F2AAB6-FCCA-4F98-B7C6-BA650BE45723}" WorkUnitID="{74F1AC57-4414-4F41-8AC6-ECA2262979AA}" Origin="Manual" Filter="7"/>
 					</ObjectInclusionList>
 					<ObjectExclusionList/>
 					<GameSyncExclusionList/>

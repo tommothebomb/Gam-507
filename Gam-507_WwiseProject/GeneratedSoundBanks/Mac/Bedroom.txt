@@ -1,20 +1,100 @@
 Event	ID	Name			Wwise Object Path	Notes
+	5025161	Stop_LouseRoll			\Default Work Unit\Roscislawa\SFX\Enemies\Stop_LouseRoll	
+	913957623	Play_Falling			\Default Work Unit\Roscislawa\Player\Movement\Play_Falling	
 	1450764177	Play_SpiderDeath			\Default Work Unit\Roscislawa\SFX\Enemies\Play_SpiderDeath	
+	1464598444	ItemGET			\Default Work Unit\Harrison\ItemGET	
+	1773612297	Play_BatteryCollect			\Default Work Unit\Roscislawa\SFX\Bedroom\Play_BatteryCollect	
 	2013900912	Play_RatSteps			\Default Work Unit\Roscislawa\SFX\Enemies\Play_RatSteps	
 	2085430272	Play_Bedroom_roomtone			\Default Work Unit\Roscislawa\Ambient\Play_Bedroom_roomtone	
+	2442501063	Play_HitEnemySounds			\Default Work Unit\Roscislawa\Player\Attacks\Play_HitEnemySounds	
+	2508207149	Play_AttackClink			\Default Work Unit\Roscislawa\Player\Attacks\Play_AttackClink	
+	2600469463	Play_Steps			\Default Work Unit\Roscislawa\Player\Movement\Play_Steps	
+	2757069037	Play_Fan			\Default Work Unit\Roscislawa\SFX\Bedroom\Play_Fan	
+	2772567846	Play_AttackCharge			\Default Work Unit\Roscislawa\Player\Attacks\Play_AttackCharge	
 	2933965675	Play_RatDeath			\Default Work Unit\Roscislawa\SFX\Enemies\Play_RatDeath	
+	3242760087	Play_Battery_placed			\Default Work Unit\Roscislawa\SFX\Bedroom\Play_Battery_placed	
+	3396348501	Stop_Falling			\Default Work Unit\Roscislawa\Player\Movement\Stop_Falling	
+	3468848948	Play_AttackSwing			\Default Work Unit\Roscislawa\Player\Attacks\Play_AttackSwing	
+	3689126666	Play_Jump			\Default Work Unit\Roscislawa\Player\Movement\Play_Jump	
+	3815410738	Play_EnemyHardSteps			\Default Work Unit\Roscislawa\SFX\Enemies\Play_EnemyHardSteps	
 	4185905132	BedroomMusicEvent			\Default Work Unit\Harrison\BedroomMusicEvent	
+	4285282925	Play_Land			\Default Work Unit\Roscislawa\Player\Movement\Play_Land	
+	4294314591	Play_LouseRoll			\Default Work Unit\Roscislawa\SFX\Enemies\Play_LouseRoll	
+
+Switch Group	ID	Name			Wwise Object Path	Notes
+	4274333454	FloorMaterial			\Default Work Unit\Roscislawa\FloorMaterial	
+
+Switch	ID	Name	Switch Group			Notes
+	114672780	Plant	FloorMaterial			
+	670602561	Soft	FloorMaterial			
+	3599861390	Hard	FloorMaterial			
+
+Game Parameter	ID	Name			Wwise Object Path	Notes
+	399052710	Falling			\Default Work Unit\Roscislawa\Falling	
 
 In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
+	11611483	HardScratchStep-002	.cache\80\{8080BF0F-F0FC-36FB-C55F-E5D1D41E2C9E}.wem		\Containers\Roscislawa\Enemies\HardSteps\HardScratchStep-002		32920
+	68710546	HardScratchStep-008	.cache\D7\{D7F0FB53-7FA3-A79F-4987-792C91E81727}.wem		\Containers\Roscislawa\Enemies\HardSteps\HardScratchStep-008		30092
+	89397176	Crank-006	.cache\B6\{B6F10CF9-B3C3-620C-B145-5F96153A44D5}.wem		\Containers\Roscislawa\Player\Jump\Rachets\Crank-006		88296
+	94395358	louseRoll-001	.cache\93\{9333DA51-B36E-62DD-4F94-6BEDB705BB18}.wem		\Containers\Roscislawa\Enemies\LouseRoll\louseRoll-001		88296
+	102405684	Crank-002	.cache\8E\{8EB2D705-8743-C1B2-2C03-E1DA9FEEC797}.wem		\Containers\Roscislawa\Player\Steps\Rachets\Crank-002		88296
+	121456320	Clink-001	.cache\87\{87500982-1A90-B06E-7DCF-A7ACDEE0C2E7}.wem		\Containers\Roscislawa\Player\AttackClink\Clink-001		103484
+	122515945	HardScratchStep-004	.cache\52\{52935C3F-12E0-981A-9B68-7706B3213FF6}.wem		\Containers\Roscislawa\Enemies\HardSteps\HardScratchStep-004		31008
+	130636404	04	.cache\AC\{AC765FE8-E1F3-ACDD-03F7-F24772F34E17}.wem		\Containers\Roscislawa\Player\HitEnemySounds\04		88296
 	133511917	ratSteps-003	.cache\94\{940D0941-201E-0CAC-BCA1-A092DDF4A853}.wem		\Containers\Roscislawa\Enemies\RatSteps\ratSteps-003		88296
 	139628217	ratSteps-005	.cache\70\{709B4952-09C6-E8D7-7998-3F210BB819C3}.wem		\Containers\Roscislawa\Enemies\RatSteps\ratSteps-005		88296
+	141583988	05	.cache\EB\{EB991EE3-4789-D52B-9264-E6E6AA51BC18}.wem		\Containers\Roscislawa\Player\HitEnemySounds\05		88296
+	165318275	Bare Step Stone Medium A	.cache\08\{08AC559D-C80F-18D0-D008-42C132C438BB}.wem		\Containers\Roscislawa\Player\Land\Step\HardMat\Bare Step Stone Medium A		42200
+	177217177	Bare Step Stone Medium B	.cache\1D\{1DC7630F-1F40-770C-7AC0-847C4CDF6D37}.wem		\Containers\Roscislawa\Player\Land\Step\HardMat\Bare Step Stone Medium B		42200
+	202898901	Crank-001	.cache\B4\{B4AB11D7-865F-E312-5ECE-AF09A61BFBA7}.wem		\Containers\Roscislawa\Player\Steps\Rachets\Crank-001		88296
+	292147062	Thud	.cache\7C\{7CD8E57F-B643-349D-784D-43BD73CA06F9}.wem		\Containers\Roscislawa\Player\Land\Land\Thud		352896
+	315457046	Boing	.cache\5C\{5CD4254B-D8A5-FF51-2A2E-7197DEC2A77F}.wem		\Containers\Roscislawa\Player\Jump\Boing		352896
+	334541834	Crank-004	.cache\60\{6050D75C-FEC9-E8A1-3400-0D81B98D8E95}.wem		\Containers\Roscislawa\Player\AttackCharge\Crank-004		88296
+	344166367	02	.cache\30\{3070F75A-94F2-6A06-0278-B503386B8786}.wem		\Containers\Roscislawa\Player\HitEnemySounds\02		88296
+	345918201	HardScratchStep-005	.cache\A8\{A8F0048E-E2BD-18E7-4B6A-8D2A4B148325}.wem		\Containers\Roscislawa\Enemies\HardSteps\HardScratchStep-005		30664
 	364237745	ratSteps-004	.cache\17\{173B13E8-CC29-349D-EB4A-5F869E287710}.wem		\Containers\Roscislawa\Enemies\RatSteps\ratSteps-004		88296
+	372529494	Crank-006	.cache\72\{721B13DE-3FB7-79D3-B260-5081594E53FF}.wem		\Containers\Roscislawa\Player\AttackCharge\Crank-006		88296
+	372960455	sfx_footstep_3	.cache\45\{45F163FF-F881-FF29-FD48-6E6E39340992}.wem		\Containers\Roscislawa\Player\Land\Step\SoftMat\sfx_footstep_3		96144
+	380061265	sfx_footstep_1	.cache\C3\{C3ACC247-4006-0E9E-6127-F62D1565FFAE}.wem		\Containers\Roscislawa\Player\Steps\Step\SoftMat\sfx_footstep_1		70296
+	396723399	Battery pick up	.cache\9D\{9DEDD9CC-6DEB-7FEB-4362-77115F24105A}.wem		\Containers\Roscislawa\Sound FXs\Bedroom\BatteryCollect\Battery pick up		10584096
+	444574170	06	.cache\77\{77CBEDF9-1276-4ADF-1397-D0C712370162}.wem		\Containers\Roscislawa\Player\HitEnemySounds\06		88296
+	503576644	louseRoll-002	.cache\04\{04FC76F4-8740-CC43-CE16-FB2282F70136}.wem		\Containers\Roscislawa\Enemies\LouseRoll\louseRoll-002		300300
+	504584392	Itemget	.cache\C1\{C1B90152-69FE-7FD0-926C-9EBBED4C21E5}.wem		\Containers\Default Work Unit\Itemget		518368
+	510044811	03	.cache\E8\{E8FD5886-103B-EAE7-8ABB-CACE9A31FE28}.wem		\Containers\Roscislawa\Player\HitEnemySounds\03		88296
+	551951250	HardScratchStep-007	.cache\7C\{7C974389-86EA-0B74-EC77-BCB5EC48FDC3}.wem		\Containers\Roscislawa\Enemies\HardSteps\HardScratchStep-007		30552
+	553738245	03	.cache\9B\{9BFF8800-42FE-E7F6-84E3-333879960021}.wem		\Containers\Roscislawa\Player\Land\Step\Plant\03		264380
+	563146009	Bare Step Stone Medium E	.cache\AB\{AB0900D6-5E6F-363F-34E4-8A6F4452799C}.wem		\Containers\Roscislawa\Player\Steps\Step\HardMat\Bare Step Stone Medium E		47628
+	571787680	Clink-002	.cache\0B\{0BF452FB-00DC-011B-8FD6-8E0B5FCC6BCD}.wem		\Containers\Roscislawa\Player\AttackClink\Clink-002		137960
+	592387553	Crank-005	.cache\BA\{BA3802F0-8865-637A-330B-C44DC42B907C}.wem		\Containers\Roscislawa\Player\AttackCharge\Crank-005		88296
+	595465124	01	.cache\DD\{DD00E1D1-FF87-5A32-716A-185B1EB0C9A8}.wem		\Containers\Roscislawa\Player\Land\Step\Plant\01		216272
+	599067161	Fan	.cache\B4\{B48861AC-1222-EDC6-9373-94E3FCF76472}.wem		\Containers\Roscislawa\Sound FXs\Bedroom\Fan		2098984
+	618137733	Battery placed	.cache\73\{73A08123-9310-7949-E69A-26EE35B4E07E}.wem		\Containers\Roscislawa\Sound FXs\Bedroom\Battery placed		10584096
+	644979800	Clink-003	.cache\9D\{9D9020E4-3DDA-C319-701E-42E9F841C829}.wem		\Containers\Roscislawa\Player\AttackClink\Clink-003		88296
+	657867990	Bare Step Stone Medium C	.cache\AA\{AA81F67F-E8D7-51FF-5D57-BFA330B076C4}.wem		\Containers\Roscislawa\Player\Steps\Step\HardMat\Bare Step Stone Medium C		43928
 	660747143	music_level_2	.cache\54\{54711797-8C64-2C6E-50C8-BA32BAB201BF}.wem		\Containers\HarrisonHunt\Bedroom Music\Bedroom Music\music_level_2		25005144
 	685661500	ratSteps-006	.cache\9B\{9BD71DAF-9E6E-758E-87AB-177D9FD1492A}.wem		\Containers\Roscislawa\Enemies\RatSteps\ratSteps-006		88296
 	687278518	ratSteps-002	.cache\45\{4508D293-8443-F8F3-E689-77D6A16957EF}.wem		\Containers\Roscislawa\Enemies\RatSteps\ratSteps-002		88296
+	691674499	04	.cache\06\{06AA73B4-2A94-2713-C1AA-C6846DCE4CC5}.wem		\Containers\Roscislawa\Player\Land\Step\Plant\04		264380
+	699824022	Empty attack	.cache\B5\{B5C8FC72-A9A4-CBBD-5EB6-CEF3BEAB467E}.wem		\Containers\Roscislawa\Player\AttackSwing\Empty attack		88296
+	715812818	HardScratchStep-006	.cache\19\{19C069E8-28AB-C297-8041-A1499EF2497B}.wem		\Containers\Roscislawa\Enemies\HardSteps\HardScratchStep-006		32156
+	732603527	zap	.cache\42\{426E421E-4836-0751-1712-2BE124851167}.wem		\Containers\Roscislawa\Sound FXs\Bedroom\BatteryCollect\zap		352896
 	751640098	RatDeath	.cache\9E\{9E1B86BB-3EF2-3002-FC1F-52869624D22D}.wem		\Containers\Roscislawa\Enemies\RatDeath		74604
+	779145042	Crank-003	.cache\75\{754A1881-FB5A-BBDA-8563-051D27124F63}.wem		\Containers\Roscislawa\Player\AttackCharge\Crank-003		88296
+	791180260	Crank-004	.cache\16\{166C6CE4-6646-9A58-A80B-C62B71EB07BB}.wem		\Containers\Roscislawa\Player\Jump\Rachets\Crank-004		88296
+	793404955	whistle	.cache\18\{18E432A6-4053-24FB-7797-99634B550BF3}.wem		\Containers\Roscislawa\Player\whistle		242980
+	809935280	Clink-004	.cache\FA\{FA465828-60BF-B9F7-BB4F-B192A9E582C0}.wem		\Containers\Roscislawa\Player\AttackClink\Clink-004		88296
 	825261531	music_levelstart	.cache\A6\{A6EFCA3F-AA2F-AAAF-6996-85D8A1019DCE}.wem		\Containers\HarrisonHunt\Bedroom Music\Bedroom Stinger\music_levelstart		3627836
+	842443730	Crank-002	.cache\F7\{F739B572-06D4-A8C9-E191-5692960C6663}.wem		\Containers\Roscislawa\Player\AttackCharge\Crank-002		88296
+	851349571	Crank-005	.cache\28\{28C2E838-E877-9581-C571-0EB94154FBCA}.wem		\Containers\Roscislawa\Player\Jump\Rachets\Crank-005		88296
+	880717134	HardScratchStep-003	.cache\54\{54208A4C-F489-AB64-CF69-C441BCF31058}.wem		\Containers\Roscislawa\Enemies\HardSteps\HardScratchStep-003		29244
+	884515715	01	.cache\A5\{A50337BB-99A5-43DD-ACBC-C8BD569F6EA0}.wem		\Containers\Roscislawa\Player\HitEnemySounds\01		88296
+	905033473	02	.cache\34\{34F4E2C6-CD6B-85EB-9C48-5F917699056C}.wem		\Containers\Roscislawa\Player\Land\Step\Plant\02		246312
+	922020441	HardScratchStep-001	.cache\4B\{4B06DA19-E673-1BC6-EF77-749D2B9519C4}.wem		\Containers\Roscislawa\Enemies\HardSteps\HardScratchStep-001		28528
 	946203881	SpiderDeath	.cache\CA\{CA898703-F7BC-1758-645F-631DA355D07E}.wem		\Containers\Roscislawa\Enemies\SpiderDeath		116800
+	979974951	Bare Step Stone Medium D	.cache\DB\{DB7AB5F5-1286-F024-159B-74ECD55160B8}.wem		\Containers\Roscislawa\Player\Land\Step\HardMat\Bare Step Stone Medium D		44128
+	1019592869	sfx_footstep_2	.cache\6A\{6A6B494B-BDDA-E24F-48FC-F3D28EB50AE5}.wem		\Containers\Roscislawa\Player\Steps\Step\SoftMat\sfx_footstep_2		109068
+	1059209542	Crank-001	.cache\CC\{CC7E6BEE-BC6A-1453-BB36-5EF16BAD7397}.wem		\Containers\Roscislawa\Player\AttackCharge\Crank-001		54328
+	1060463817	Crank-003	.cache\F6\{F672C093-19F7-68A6-AA42-0095E1D22295}.wem		\Containers\Roscislawa\Player\Steps\Rachets\Crank-003		88296
 	1063182066	Bedroom roomtone	.cache\E5\{E56109C9-4513-533E-B59A-53B2B9FD01E7}.wem		\Containers\Roscislawa\Sound FXs\Ambients\Bedroom roomtone		10584096
 	1066853616	ratSteps-001	.cache\81\{81D52BF6-B90E-F38B-53E0-03AE5052841D}.wem		\Containers\Roscislawa\Enemies\RatSteps\ratSteps-001		88296
 

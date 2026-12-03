@@ -21,10 +21,13 @@ namespace AK
         static const AkUniqueID PLAY_ATTACKCHARGE = 2772567846U;
         static const AkUniqueID PLAY_ATTACKCLINK = 2508207149U;
         static const AkUniqueID PLAY_ATTACKSWING = 3468848948U;
+        static const AkUniqueID PLAY_BATTERY_PLACED = 3242760087U;
+        static const AkUniqueID PLAY_BATTERYCOLLECT = 1773612297U;
         static const AkUniqueID PLAY_BEDROOM_ROOMTONE = 2085430272U;
         static const AkUniqueID PLAY_BROOM = 3739031005U;
         static const AkUniqueID PLAY_ENEMYHARDSTEPS = 3815410738U;
         static const AkUniqueID PLAY_FALLING = 913957623U;
+        static const AkUniqueID PLAY_FAN = 2757069037U;
         static const AkUniqueID PLAY_FRIDGE_CLOSE12 = 826038409U;
         static const AkUniqueID PLAY_FRIDGE_CLOSE14 = 826038415U;
         static const AkUniqueID PLAY_FRIDGE_OPEN11 = 2921916046U;
@@ -34,6 +37,7 @@ namespace AK
         static const AkUniqueID PLAY_KITCHEN_ROOMTONE = 209112860U;
         static const AkUniqueID PLAY_KITCHENROOMTONE22 = 1295599627U;
         static const AkUniqueID PLAY_LAND = 4285282925U;
+        static const AkUniqueID PLAY_LOUSEROLL = 4294314591U;
         static const AkUniqueID PLAY_MICROWAVEBING30 = 2361751234U;
         static const AkUniqueID PLAY_MICROWAVECLOSE27 = 4104439926U;
         static const AkUniqueID PLAY_MICROWAVEHUM28 = 3314291739U;
@@ -64,6 +68,7 @@ namespace AK
         static const AkUniqueID PLAY_TAPCONTAINER = 2005916398U;
         static const AkUniqueID PLAY_TOASTER_SET15 = 2722711969U;
         static const AkUniqueID STOP_FALLING = 3396348501U;
+        static const AkUniqueID STOP_LOUSEROLL = 5025161U;
         static const AkUniqueID STOP_MICROWAVEHUM28 = 1635482329U;
     } // namespace EVENTS
 

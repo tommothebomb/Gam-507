@@ -1668,6 +1668,134 @@
 								</Sound>
 							</ChildrenList>
 						</Folder>
+						<Folder Name="Bedroom" ID="{E696E3E2-6051-4DAE-86C4-7A275A92E757}" ShortID="947213953">
+							<ChildrenList>
+								<Sound Name="Fan" ID="{3621A059-E475-4C36-95D2-4C1E632E8D89}" ShortID="931261992">
+									<PropertyList>
+										<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{83CBD218-E0E1-43EE-9629-B9FB02393905}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7C587F03-5BC9-4AD5-8F79-07FF532F866D}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Fan" ID="{F5D9FCE8-DC11-43BA-9198-F3A17606AF35}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimEnd" Type="Real64" Value="11.89846"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>Fan.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="599067161"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Fan" ID="{F5D9FCE8-DC11-43BA-9198-F3A17606AF35}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Battery placed" ID="{29E2A436-82F0-4A04-AE92-B65BC306C898}" ShortID="985874940">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{83CBD218-E0E1-43EE-9629-B9FB02393905}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7C587F03-5BC9-4AD5-8F79-07FF532F866D}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Battery placed" ID="{B584D2BE-5B37-4C1C-B8A9-106867E7B930}">
+											<Language>SFX</Language>
+											<AudioFile>Battery placed.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="618137733"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Battery placed" ID="{B584D2BE-5B37-4C1C-B8A9-106867E7B930}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<BlendContainer Name="BatteryCollect" ID="{EA29CB8E-F2C8-4130-8936-7C5E1CAB01A5}" ShortID="744381813">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{83CBD218-E0E1-43EE-9629-B9FB02393905}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7C587F03-5BC9-4AD5-8F79-07FF532F866D}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<Sound Name="Battery pick up" ID="{44CFF270-1F56-4536-91B1-61EFCDEE6601}" ShortID="892951997">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{83CBD218-E0E1-43EE-9629-B9FB02393905}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7C587F03-5BC9-4AD5-8F79-07FF532F866D}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="Battery pick up" ID="{F6D89894-2EE0-4546-B687-6EACBFA15CC0}">
+													<Language>SFX</Language>
+													<AudioFile>Battery pick up.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="396723399"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="Battery pick up" ID="{F6D89894-2EE0-4546-B687-6EACBFA15CC0}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="zap" ID="{1F137172-7AFD-4DB5-B5A6-3ABEBFE66F13}" ShortID="926529244">
+											<PropertyList>
+												<Property Name="InitialDelay" Type="Real64">
+													<ValueList>
+														<Value>0.15</Value>
+													</ValueList>
+												</Property>
+												<Property Name="Pitch" Type="int32">
+													<ValueList>
+														<Value>740</Value>
+													</ValueList>
+												</Property>
+												<Property Name="Volume" Type="Real64">
+													<ValueList>
+														<Value>-3</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{83CBD218-E0E1-43EE-9629-B9FB02393905}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7C587F03-5BC9-4AD5-8F79-07FF532F866D}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="untitled-054" ID="{12866E13-BDA0-4718-BAA7-87E46BA2A511}">
+													<Language>SFX</Language>
+													<AudioFile>untitled-054.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="732603527"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="untitled-054" ID="{12866E13-BDA0-4718-BAA7-87E46BA2A511}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+									</ChildrenList>
+								</BlendContainer>
+							</ChildrenList>
+						</Folder>
 					</ChildrenList>
 				</Folder>
 				<Folder Name="Music" ID="{8416516F-76F2-4719-B9D8-805F26FA4DFB}" ShortID="1005313598">
@@ -4539,11 +4667,6 @@
 										</ModifierInfo>
 									</ModifierList>
 								</Property>
-								<Property Name="Volume" Type="Real64">
-									<ValueList>
-										<Value>-4</Value>
-									</ValueList>
-								</Property>
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Attenuation">
@@ -4877,6 +5000,105 @@
 								<ActiveSource Name="Animals, Insect, Caterpillar, Bite, Eat Leaf 01 SND14709" ID="{C768753E-3429-4284-91B8-6B00468EC972}" Platform="Linked"/>
 							</ActiveSourceList>
 						</Sound>
+						<RandomSequenceContainer Name="LouseRoll" ID="{878D75AC-9811-47FE-93CC-E0CFA673B7D0}" ShortID="617315380">
+							<PropertyList>
+								<Property Name="MaxReachedBehavior" Type="int16" Value="1"/>
+								<Property Name="MaxSoundPerInstance" Type="int16">
+									<ValueList>
+										<Value>1</Value>
+									</ValueList>
+								</Property>
+								<Property Name="PlayMechanismStepOrContinuous" Type="int16" Value="0"/>
+								<Property Name="RandomOrSequence" Type="int16" Value="0"/>
+								<Property Name="UseMaxSoundPerInstance" Type="bool">
+									<ValueList>
+										<Value>True</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Attenuation">
+									<ObjectRef Name="EnemyAttenuation" ID="{A51AA9DC-CE1D-41F4-83A3-E88AC60E71A4}" WorkUnitID="{B1DCC4B2-1D5D-4379-8027-DE7D99B11518}"/>
+								</Reference>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{83CBD218-E0E1-43EE-9629-B9FB02393905}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="SFX" ID="{4E6FBD19-E879-4582-9F30-0B432B4EA021}" WorkUnitID="{7C587F03-5BC9-4AD5-8F79-07FF532F866D}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="louseRoll-001" ID="{331D4772-888C-4412-8AC6-82953762A4C6}" ShortID="503085229">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{83CBD218-E0E1-43EE-9629-B9FB02393905}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7C587F03-5BC9-4AD5-8F79-07FF532F866D}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="untitled-052" ID="{2F7F31DD-9AE7-40F4-BD90-6C0A4466FC26}">
+											<Language>SFX</Language>
+											<AudioFile>untitled-052.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="94395358"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="untitled-052" ID="{2F7F31DD-9AE7-40F4-BD90-6C0A4466FC26}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="louseRoll-002" ID="{2C62CB11-A233-45AF-B7AD-847EB3E66E39}" ShortID="239609900">
+									<PropertyList>
+										<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{83CBD218-E0E1-43EE-9629-B9FB02393905}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7C587F03-5BC9-4AD5-8F79-07FF532F866D}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="untitled-053" ID="{B369B369-2511-4D2D-8A6A-2B579164BD07}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="1.29816"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>untitled-053.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="503576644"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="untitled-053" ID="{B369B369-2511-4D2D-8A6A-2B579164BD07}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+							<ObjectLists>
+								<ObjectList Name="Playlist">
+									<PluginInnerObject Name="" ID="{CFE26E30-D5A9-475A-BEAF-C5EFD09D7C29}" PluginName="PlaylistSlot" CompanyID="0" PluginID="86">
+										<ReferenceList>
+											<Reference Name="PlaylistObject">
+												<ObjectRef Name="louseRoll-001" ID="{331D4772-888C-4412-8AC6-82953762A4C6}" WorkUnitID="{F748D5B2-011F-4010-84DA-3FF800CA2C7E}"/>
+											</Reference>
+										</ReferenceList>
+									</PluginInnerObject>
+									<PluginInnerObject Name="" ID="{DAD0E1D7-BD35-444E-A5F9-91DC1E0F1E6D}" PluginName="PlaylistSlot" CompanyID="0" PluginID="86">
+										<ReferenceList>
+											<Reference Name="PlaylistObject">
+												<ObjectRef Name="louseRoll-002" ID="{2C62CB11-A233-45AF-B7AD-847EB3E66E39}" WorkUnitID="{F748D5B2-011F-4010-84DA-3FF800CA2C7E}"/>
+											</Reference>
+										</ReferenceList>
+									</PluginInnerObject>
+								</ObjectList>
+							</ObjectLists>
+						</RandomSequenceContainer>
 					</ChildrenList>
 				</Folder>
 			</ChildrenList>
